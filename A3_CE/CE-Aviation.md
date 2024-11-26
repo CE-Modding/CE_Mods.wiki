@@ -69,6 +69,10 @@ Provides various aviation munitions, that are able to be fitted to most aircraft
 "CE_MAIN"
 ```
 
+##### P3Ds Information
+P3Ds included in this pbo, within the DynamicLoadout folder are sourced from [Aegis's open source repositery](https://github.com/senicluxus/A3_Aegis_Public_Releases/tree/main).
+
+
 ### CE_Air_Equipment
 Provides various some aviation related equipment. <br>
 
