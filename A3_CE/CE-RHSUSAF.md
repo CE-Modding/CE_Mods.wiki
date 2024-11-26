@@ -238,3 +238,36 @@ picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_AP.paa";
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_IRDIM.paa";
   ![IRDIM Magazine UI Picture](https://i.gyazo.com/18d9bcad9ecdf025f994ffb361d5c535.png)
 
+### RHICC_RHS
+
+#### Description: 
+Adds a bridge between RHSUSAF and [RHICC](https://steamcommunity.com/sharedfiles/filedetails/?id=2942075551)  <br>
+
+- RHICC mod is setup as softdependency, it only functions if you subscribe and load "RHICC (Rigid Hull Inflatable Commando Craft)"  <br>
+
+- This mod DOES NOT override the standard RHICC. This means the default RHICC assets WILL NOT have/use this config.  <br>
+
+#### Assets Provided:
+- RHS_RHICC_MAIN
+  - Baseclass, inherits from RHICC_MAIN
+  - Overrides ammo & magazines being used, to be either RHS or Custom ones.
+  - Added to SOCOM faction
+  - Added SWCC crew.
+
+- RHS_RHICC_GREEN
+  - Green texture
+
+- RHS_RHICC_GREY
+  - Grey texture
+
+#### Required Addons:
+```
+"rhsusf_main",
+"rhsusf_c_troops",
+"rhsusf_c_markvsoc",
+"A3_Boat_F",
+"A3_Boat_F_Civilian_Boat",
+"CE_MAIN",
+"CE_RHSUSAF_MagsAmmo",
+"RHICC"
+```
