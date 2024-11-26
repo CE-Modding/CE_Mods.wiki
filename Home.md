@@ -10,9 +10,11 @@ General Profile Links:
 [Steam](https://steamcommunity.com/id/CEagle)
 [Nexus](https://next.nexusmods.com/profile/EagleStudios)
 
+======
+
 # [Arma 3](https://steamcommunity.com/id/CEagle/myworkshopfiles/?appid=107410&sort=score&browsefilter=myfiles&view=imagewall)
-[Blastcore Murr Edited](A3_Blastcore-Murr-Edited)
-[Ballistic Missiles V2](A3_Ballistic_Missiles_V2)
+[Blastcore Murr Edited](A3_Blastcore-Murr-Edited) <br>
+[Ballistic Missiles V2](A3_Ballistic_Missiles_V2) <br>
 [CE - 3CB BAF ACE Arsenal Extended](A3_CE_BAF_ACEX)
 [CE - 3CB BAF Edited](A3_CE_BAF_Edit)
 [CE - ACE Arsenal Music](A3_CE_ACE_ArsenalMusic)
@@ -33,7 +35,11 @@ General Profile Links:
 [CE - Zen Markers Remove Editable ](A3_CE_Zen_Markers)
 [CE - BLANKTEMPLATE ](A3_CE_BLANKTEMPLATE)
 
+======
+
 # [Nexus - Fallout London](https://next.nexusmods.com/profile/EagleStudios/mods?gameId=6332)
 [FO:L - 3DMA Avon M53](Nexus_FO_London_3DMA_AvonM53)
+
+======
 
 # [Factorio](https://mods.factorio.com/user/C_Eagle)
