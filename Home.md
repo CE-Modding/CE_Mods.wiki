@@ -14,32 +14,32 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 
 [Arma 3 (Steam)](https://steamcommunity.com/id/CEagle/myworkshopfiles/?appid=107410&sort=score&browsefilter=myfiles&view=imagewall)
 ======
-[Blastcore Murr Edited](A3_Blastcore_Murr_Edited) <br>
-[Ballistic Missiles V2](A3_Ballistic_Missiles_V2) <br>
-[CE - 3CB BAF ACE Arsenal Extended](A3_CE_BAF_ACEX) <br>
-[CE - 3CB BAF Edited](A3_CE_BAF_Edit) <br>
-[CE - ACE Arsenal Music](A3_CE_ACE_ArsenalMusic) <br>
-[CE - Aviation](A3_CE_Aviation) <br>
-[CE - EJ Future Assets Hidden](A3_CE_EJ_FutureAssetsHidden) <br>
-[CE - EJ Helicopters with AarenSoundCore](A3_CE_EJ_AarenSoundCore) <br>
-[CE - EJ MH60 Edited](A3_CE_EJ_MH60) <br>
-[CE - Fire Support Plus](A3_CE_FSP) <br>
-[CE - Generals](A3_CE_Generals) <br>
-[CE - GRM Studio Assets](A3_CE_GRM) <br>
-[CE - KAT Chemical Extended](A3_CE_KAT_ChemicalExtended) <br>
-[CE - MAIN](A3_CE_MAIN) <br>
-[CE - RHSUSAF](A3_CE_RHSUSAF) <br>
-[CE - SKYSHIELD](A3_CE_SKYSHIELD) <br>
-[CE - STANTA](A3_CE_STANTA) <br>
-[CE - Updated Compats for Kimi HMDS](A3_CE_HMDs) <br>
-[CE - Vurtual M998 Edited](A3_CE_Vurtual_M998_Edit) <br>
-[CE - Zen Markers Remove Editable ](A3_CE_Zen_Markers) <br>
+[Blastcore Murr Edited](Blastcore_Murr_Edited) <br>
+[Ballistic Missiles V2](Ballistic_Missiles_V2) <br>
+[CE - 3CB BAF ACE Arsenal Extended](CE_BAF_ACEX) <br>
+[CE - 3CB BAF Edited](CE_BAF_Edit) <br>
+[CE - ACE Arsenal Music](CE_ACE_ArsenalMusic) <br>
+[CE - Aviation](CE_Aviation) <br>
+[CE - EJ Future Assets Hidden](CE_EJ_FutureAssetsHidden) <br>
+[CE - EJ Helicopters with AarenSoundCore](CE_EJ_AarenSoundCore) <br>
+[CE - EJ MH60 Edited](CE_EJ_MH60) <br>
+[CE - Fire Support Plus](CE_FSP) <br>
+[CE - Generals](CE_Generals) <br>
+[CE - GRM Studio Assets](CE_GRM) <br>
+[CE - KAT Chemical Extended](CE_KAT_ChemicalExtended) <br>
+[CE - MAIN](CE_MAIN) <br>
+[CE - RHSUSAF](CE_RHSUSAF) <br>
+[CE - SKYSHIELD](CE_SKYSHIELD) <br>
+[CE - STANTA](CE_STANTA) <br>
+[CE - Updated Compats for Kimi HMDS](CE_HMDs) <br>
+[CE - Vurtual M998 Edited](CE_Vurtual_M998_Edit) <br>
+[CE - Zen Markers Remove Editable ](CE_Zen_Markers) <br>
 
 <br> <br>
 
 [Fallout London (Nexus)](https://next.nexusmods.com/profile/EagleStudios/mods?gameId=6332)
 ======
-[FO:L - 3DMA Avon M53](Nexus_FO_London_3DMA_AvonM53) <br>
+[FO:L - 3DMA Avon M53](3DMA_AvonM53) <br>
 
 <br> <br>
 
