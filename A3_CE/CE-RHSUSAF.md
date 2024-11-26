@@ -203,40 +203,40 @@ picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_AP.paa";
 #### Template (Without Ammo Type UI)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\Zmagazine_Template.paa";
 - [Download Here](https://drive.google.com/file/d/1Bwrg2zBd4fce8uJwWleIlmHqVYH_dLkU/view?usp=sharing)
-  ![Template Magazine UI Picture (Without Ammo Type UI)](https://i.gyazo.com/87cb37003d08225567dc0cbd8d892a52.png)
+![Template Magazine UI Picture (Without Ammo Type UI)](https://i.gyazo.com/87cb37003d08225567dc0cbd8d892a52.png)
 
 #### Template (With Ammo Type UI)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine.paa";
 - [Download Here](https://drive.google.com/file/d/1BmybmhwpsNwYL7QSV8t5zpWSEZVp0gX9/view?usp=sharing)
-  ![Template Magazine UI Picture (With Ammo Type UI)](https://i.gyazo.com/f8ccb6db93764941b184df2386926ff6.png)
+![Template Magazine UI Picture (With Ammo Type UI)](https://i.gyazo.com/f8ccb6db93764941b184df2386926ff6.png)
 
 #### ARMOUR PIERCING (AP)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_AP.paa";
-  ![AP Magazine UI Picture](https://i.gyazo.com/6687607f3898c45ee9f75211d1caf74e.png)
+![AP Magazine UI Picture](https://i.gyazo.com/6687607f3898c45ee9f75211d1caf74e.png)
 
 #### ARMOUR PIERCING TRACER (AP-T)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_AP-T.paa";
-  ![AP-T Magazine UI Picture](https://i.gyazo.com/73d8cec73b10fef7d40a5752e4e3d35e.png)
+![AP-T Magazine UI Picture](https://i.gyazo.com/73d8cec73b10fef7d40a5752e4e3d35e.png)
 
 #### HIGH EXPLOSIVE INCENDIARY (HEI)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_HEI.paa";
-  ![HEI Magazine UI Picture](https://i.gyazo.com/6f62e969ac8f7a7664ba3f8d3627c05d.png)
+![HEI Magazine UI Picture](https://i.gyazo.com/6f62e969ac8f7a7664ba3f8d3627c05d.png)
 
 #### HIGH EXPLOSIVE INCENDIARY (HEI-T)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_HEI-T.paa";
-  ![HEI Magazine UI Picture](https://i.gyazo.com/273b89108daef38f921d4053cc6c6133.png)
+![HEI Magazine UI Picture](https://i.gyazo.com/273b89108daef38f921d4053cc6c6133.png)
 
 #### HIGH EXPLOSIVE INCENDIARY (HEIAP)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_HEIAP.paa";
-  ![HEI Magazine UI Picture](https://i.gyazo.com/603bcbec446a5257cff3439bd3587bf0.png)
+![HEI Magazine UI Picture](https://i.gyazo.com/603bcbec446a5257cff3439bd3587bf0.png)
 
 #### HIGH EXPLOSIVE INCENDIARY (HEIAP-T)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_HEIAP-T.paa";
-  ![HEI Magazine UI Picture](https://i.gyazo.com/6e47a590ef9cc7488ec0fe06c143e193.png)
+![HEI Magazine UI Picture](https://i.gyazo.com/6e47a590ef9cc7488ec0fe06c143e193.png)
 
 #### INFRARED DIM-BURNING TRACER (IRDIM)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_IRDIM.paa";
-  ![IRDIM Magazine UI Picture](https://i.gyazo.com/18d9bcad9ecdf025f994ffb361d5c535.png)
+![IRDIM Magazine UI Picture](https://i.gyazo.com/18d9bcad9ecdf025f994ffb361d5c535.png)
 
 ### RHICC_RHS
 
