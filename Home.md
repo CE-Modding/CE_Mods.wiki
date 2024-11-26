@@ -38,13 +38,13 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 
 <br> <br>
 
-# [Fallout London (Nexus)](https://next.nexusmods.com/profile/EagleStudios/mods?gameId=6332)
+[Fallout London (Nexus)](https://next.nexusmods.com/profile/EagleStudios/mods?gameId=6332)
 ======
 [FO:L - 3DMA Avon M53](Nexus_FO_London_3DMA_AvonM53) <br>
 
 <br> <br>
 
-# [Factorio](https://mods.factorio.com/user/C_Eagle)
+[Factorio](https://mods.factorio.com/user/C_Eagle)
 ======
 
 <br> <br>
