@@ -70,7 +70,7 @@ Provides various aviation munitions, that are able to be fitted to most aircraft
 ```
 
 ### CE_Air_Equipment
-Provides various some aviation related equipment.  <br>
+Provides various some aviation related equipment. <br>
 
 The JMHCS is entirely a softdependency mod, that only functions if you subscribe and load "FIR AWS"
 
@@ -102,9 +102,9 @@ The JMHCS is entirely a softdependency mod, that only functions if you subscribe
 ```
 
 ### CE_Flares
-This is an edit of vanilla aviation flares.  <br>
-**This will not work on any vehicle that doesn't have the "CE_CMLauncher" that this mod creates aka it will only work on vehicles that require this mod. **  <br>
-This also combines IR and Chaff into one single flare, which does in fact matter (even more so when using RHS with its IR tracking munitions).  <br>
+This is an edit of vanilla aviation flares. <br>
+**This will not work on any vehicle that doesn't have the "CE_CMLauncher" that this mod creates aka it will only work on vehicles that require this mod. ** <br>
+This also combines IR and Chaff into one single flare, which does in fact matter (even more so when using RHS with its IR tracking munitions). <br>
 
 #### Assets Provided:
 - 240rnd Flare/Chaff 'Magazine'
@@ -176,7 +176,7 @@ magazines[]=
 ### HangarGates
 This is a minor mod that just adds in premade compostions for "SilentFox's ★ Aircraft Shelter Gate" <br>
 
-- It is entirely a softdependency mod, that only functions if you subscribe and load "SilentFox's ★ Aircraft Shelter Gate".  <br>
+- It is entirely a softdependency mod, that only functions if you subscribe and load "SilentFox's ★ Aircraft Shelter Gate". <br>
 - It also contains a CUP softdependency, that only functions if you subscribe and load "CUP Terrains - Core". <br>
 
 ![Hangar Gates in Action](https://i.gyazo.com/4bf17449fd4fc1e11814d7f271e5bb38.jpg)
