@@ -34,7 +34,6 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 [CE - Updated Compats for Kimi HMDS](A3_CE_HMDs) <br>
 [CE - Vurtual M998 Edited](A3_CE_Vurtual_M998_Edit) <br>
 [CE - Zen Markers Remove Editable ](A3_CE_Zen_Markers) <br>
-[CE - BLANKTEMPLATE ](A3_CE_BLANKTEMPLATE) <br>
 
 <br> <br>
 
