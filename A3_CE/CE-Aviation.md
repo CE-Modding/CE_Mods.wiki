@@ -181,3 +181,12 @@ This is a minor mod that just adds in premade compostions for "SilentFox's ★ A
 
 - Tan Hangar with Upwards Rolling Gate
   - Adds compositon that uses CUP's Tan Hangar, adding in the appropriate upward rolling Aircraft Shelter Gate.
+
+#### Required Addons:
+```
+"SilentF0x_Airplanehangar_Gate"
+```
+#### SoftDependency Addons:
+```
+"CUP_Core"
+```
