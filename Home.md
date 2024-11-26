@@ -14,7 +14,7 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 
 [Arma 3 (Steam)](https://steamcommunity.com/id/CEagle/myworkshopfiles/?appid=107410&sort=score&browsefilter=myfiles&view=imagewall)
 ======
-[Blastcore Murr Edited](A3_Blastcore-Murr-Edited) <br>
+[Blastcore Murr Edited](A3_Blastcore_Murr_Edited) <br>
 [Ballistic Missiles V2](A3_Ballistic_Missiles_V2) <br>
 [CE - 3CB BAF ACE Arsenal Extended](A3_CE_BAF_ACEX) <br>
 [CE - 3CB BAF Edited](A3_CE_BAF_Edit) <br>
