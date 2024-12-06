@@ -32,34 +32,36 @@ Aims to upgrade or improve the MH/AH-6M 'Littlebird'
 ```
 
 ### AH-6M Pylon Presets
+These presets are available on all AH-6M aircraft, but can create no magazine bugs when swapping between loadouts (idk why, I cant seem to fix this). <br>
+Each preset is available as a seperate aircraft with the preset as its default loadout. <br>
 ```
-class Standard
+class Standard // CE_MELB_AH6M_Standard
 {
   attachment[]=
   {
-    "rhs_mag_M151_7",
+    "rhs_mag_ATAS_2",
     "rhs_mag_m134_pylon_3000",
     "rhs_mag_m134_pylon_3000",
-    "rhs_mag_M151_7"
+    "rhs_mag_M229_19"
   };
-  displayname="Standard (M134{APT}+RKT)";
+  displayname="Standard (M134{APT}+RKT+ATAS)";
 };
 ```
 ```
-class Standard_SLAP
+class Standard_SLAPT // CE_MELB_AH6M_Standard_SLAPT
 {
   attachment[]=
   {
-    "rhs_mag_M151_7",
-    "rhs_mag_m134_pylon_3000_SLAP",
-    "rhs_mag_m134_pylon_3000_SLAP",
-    "rhs_mag_M151_7"
+    "rhs_mag_ATAS_2",
+    "rhs_mag_m134_pylon_3000_SLAPT",
+    "rhs_mag_m134_pylon_3000_SLAPT",
+    "rhs_mag_M229_19"
   };
-  displayname="Standard (M134{SLAP}+RKT)";
+  displayname="Standard (M134{SLAPT}+RKT+ATAS)";
 };
 ```
 ```
-class CE_CAS
+class CE_CAS // CE_MELB_AH6M_CAS
 {
   attachment[]=
   {
@@ -72,20 +74,7 @@ class CE_CAS
 };
 ```
 ```
-class CE_CAS_SLAP
-{
-  attachment[]=
-  {
-    "rhs_mag_M229_19",
-    "rhs_mag_m134_pylon_3000_SLAPT",
-    "rhs_mag_m134_pylon_3000_SLAPT",
-    "rhsusf_mag_gau19_melb_right"
-  };
-  displayname="CAS (GAU+M134{SLAPT}+RKT)";
-};
-```
-```
-class CE_CAS_HEI
+class CE_CAS_HEI // CE_MELB_AH6M_CAS_HEI
 {
   attachment[]=
   {
@@ -95,19 +84,6 @@ class CE_CAS_HEI
     "rhsusf_mag_gau19_melb_right_HEI"
   };
   displayname="Heavy CAS (GAU{HEI}+RKT+ATAS)";
-};
-```
-```
-class CE_CAS_SLAP_HEI
-{
-  attachment[]=
-  {
-    "rhs_mag_M229_19",
-    "rhs_mag_m134_pylon_3000_SLAPT",
-    "rhs_mag_m134_pylon_3000_SLAPT",
-    "rhsusf_mag_gau19_melb_right_HEI"
-  };
-  displayname="Heavy CAS (GAU{HEI}+M134{SLAPT}+RKT)";
 };
 ```
 
