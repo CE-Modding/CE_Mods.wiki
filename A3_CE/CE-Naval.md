@@ -1,6 +1,8 @@
 ## CE - Naval
 
 ### CE_Naval_Ships
+![HMS Plymouth](https://i.imgur.com/LH48agS.jpeg)
+![HMAS Sydney](https://i.imgur.com/4lT7Kv4.jpeg)
 
 #### Description: 
 Is the parent file for the entire mod.
