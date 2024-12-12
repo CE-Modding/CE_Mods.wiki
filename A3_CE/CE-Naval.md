@@ -241,7 +241,7 @@ Primarily being used in my other Naval pbos; but some sfx can be used by anyone,
 
 #### Addons Required:
 ```
-CE_MAIN"
+"CE_MAIN"
 ```
 
 ### CE_Naval_Weapons
