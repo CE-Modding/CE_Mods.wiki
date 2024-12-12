@@ -28,6 +28,7 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 [CE - GRM Studio Assets](CE-GRM) <br>
 [CE - KAT Chemical Extended](CE-KAT-ChemicalExtended) <br>
 [CE - MAIN](CE-MAIN) <br>
+[CE - Naval](CE-Naval) <br>
 [CE - RHSUSAF Edited](CE-RHSUSAF-Edited) <br>
 [CE - SKYSHIELD](CE-SKYSHIELD) <br>
 [CE - STANTA](CE-STANTA) <br>
