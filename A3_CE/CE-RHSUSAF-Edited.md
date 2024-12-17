@@ -247,3 +247,44 @@ Adds a bridge between RHSUSAF and [RHICC](https://steamcommunity.com/sharedfiles
 "CE_RHSUSAF_MagsAmmo",
 "RHICC"
 ```
+
+### TFV_opscore
+
+#### Description: 
+Re-textures the RHS op-cores Covers and adds some common camouflage patterns  <br>
+Is just a recomplied (and non-edited) version of https://steamcommunity.com/sharedfiles/filedetails/?id=2845206786 
+
+- The ACE compat that the original mod comes with, is now setup as softdependency, it only functions if you subscribe and load "ACE" <br>
+
+#### Assets Provided:
+*Please see the original mods' steam page for images of the following* <br>
+- TFV_headgear_opscore_cover_mc
+  - Multicam Cover
+    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+
+- TFV_headgear_opscore_cover_mcA
+  - Multicam Arid Cover
+    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+
+- TFV_headgear_opscore_cover_mcB
+  - Multicam Black Cover
+    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+
+- TFV_headgear_opscore_cover_mcT
+  - Multicam Tropic Cover
+    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+
+- TFV_headgear_opscore_cover_rgr
+  - Tan Cover
+    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+
+- TFV_headgear_opscore_cover_blk
+  - Black Cover
+    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+
+#### Required Addons:
+```
+"rhsusf_infantry",
+"rhsusf_infantry2"
+```
+
