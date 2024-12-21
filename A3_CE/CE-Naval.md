@@ -26,6 +26,7 @@ Is the parent file for the entire mod.
 
 - CE_Naval_Ships_ShipNames
     - Provides various premade ship names that can be used on the Jets DLC Destroyer. *Unknown if EF LPD can use them*
+    - Each Country has a premade ship (*where applicable* {ex Yukon for LHD does not}) with the corrosponding flag/ensign attached. 
     - I have provided the EXACT filepaths, to be used when inputting a usertexture. 
         - Canada
             - LHD or LPD <br> Needs to be used on a usertexture, then aligned with said ship type <br> LHD or LPD is the suggested use, as this ship name is fictional.
@@ -145,7 +146,8 @@ Is the parent file for the entire mod.
              
 #### Addons Required:
 ```
-CE_MAIN",
+"A3_Boat_F_Destroyer_Destroyer_01",
+"CE_MAIN",
 "CE_Naval_SFX"
 ```
 
@@ -258,6 +260,9 @@ Is parent file for my other Naval Weapon System pbos. <br>
 - CE_Naval_Weapons_B_Ship_MRLS_dark_01_F
     - Adds additional Mk.41 with dark blue texture
     - Texture sourced from [Aegis's open source repositery](https://github.com/senicluxus/A3_Aegis_Public_Releases/tree/main).
+
+- SLBM
+    - Adds RUS style SLBM missile
 
 #### Addons Required:
 ```
