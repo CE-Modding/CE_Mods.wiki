@@ -1,7 +1,8 @@
 ## CE - Naval
 
 ### CE_Naval_Ships
-![HMS Plymouth](https://i.imgur.com/LH48agS.jpeg)
+![HMS Glasgow](https://i.imgur.com/8JdSBwg.jpeg)
+![HMCS Fraser](https://i.imgur.com/UZqRjET.jpeg)
 ![HMAS Sydney](https://i.imgur.com/4lT7Kv4.jpeg)
 
 #### Description: 
