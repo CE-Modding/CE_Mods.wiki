@@ -3,7 +3,7 @@
 ### CE_Naval_Ships
 ![HMS Glasgow](https://i.imgur.com/8JdSBwg.jpeg)
 ![HMCS Fraser](https://i.imgur.com/UZqRjET.jpeg)
-![HMAS Sydney](https://i.imgur.com/4lT7Kv4.jpeg)
+![HMAS Flinders](https://i.imgur.com/CmKo2Nj.jpeg)
 
 #### Description: 
 Is the parent file for the entire mod.
