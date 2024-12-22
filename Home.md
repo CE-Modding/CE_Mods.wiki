@@ -48,3 +48,6 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 ======
 
 <br> <br>
+
+### General Files (Help Files, References etc)
+[Arma 3 Video Settings & Arma 3 Sync Settings](A3-Settings) <br>
