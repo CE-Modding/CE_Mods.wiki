@@ -18,20 +18,105 @@ Contains config and source-code for my European terrains
 
 #### Addons Required:
 ```
-"CE_MAIN"
+"CE_MAIN",
+"CE_GRMSA_Surfaces",
+"CE_GRMSA_Objects",
+"CE_GRMSA_Markers"
 ```
 
+### CE_GRMSA_AmericaWorld
+
+#### Description: 
+Contains config and source-code for my American terrains
+
+#### Assets Provided:
+- CE_America
+  - Base worldName, is the parent CfgWorlds class.
+
+- CE_AmericaGeneral
+  - Generalised American themed CfgWorlds type.
+
+- CE_AmericaTropical
+  - Think Florida Keys / New Orleans themed CfgWorlds type.
+
+- CE_AmericaArid
+  - Dry Desert-like themed CfgWorlds type.
+
+#### Addons Required:
+```
+"CE_MAIN",
+"CE_GRMSA_Surfaces",
+"CE_GRMSA_Objects",
+"CE_GRMSA_Markers",
+"CE_GRMSLR_Master",     <--- For The American Buildings / Objects included
+"Bro_FtPolk",           <--- Project America - Objects
+"Bro_Objects",          <--- Project America - Objects
+"WBG_objects",          <--- Project America - Objects
+"cnd_propspack"         <--- Project America - Objects
+```
+
+Project America - Objects: [Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)
+
+### CE_GRMSA_Surfaces
+
+#### Description: 
+Contains CfgSurfaces and textures files, soley to be used in terrains. 
+
+#### Addons Required:
+```
+"CE_MAIN",
+"A3_Map_Data",
+"A3_Map_Malden"
+```
+
+### CE_GRMSA_Markers
+
+#### Description: 
+Contains CfgLocationTypes and texture files, primarily to be used in terrains. 
+
+#### Assets Provided:
+- CEloc_Helipad
+  - Is a Helipad / LZ Marker ![Link](https://i.imgur.com/hhvCLau.png)
+  - Appears in BLUFOR Blue.
+
+- CEloc_HeliService
+  - Is a Helicopter Servicing Area Marker ![Link](https://i.imgur.com/cBDOtas.png)
+  - Appears in White (As Shown In Image).
+
+- CEloc_Hospital
+  - Is a Hospital marker ![Link](https://i.imgur.com/16bKHTA.png)
+  - Appears in Back and White (As Shown In Image).
+
+- CEloc_MinorLocation
+  - Inherits from VegetationFir
+    - Does not have a texture/marker. 
+    - Copies the style of text & size of text. 
 
 
+#### Addons Required:
+```
+"CE_MAIN",
+"A3_UI_F"
+```
 
+### CE_GRMSA_Objects
 
+#### Description: 
+Contains Personally Created (Or Bought) assets.
 
+#### Assets Provided:
+- CE_GRMSA_Objects_100m
+  - Big Billboard with 100m written on it
+  - Ideal for use of Ranges.
+  - Also ha
 
+- CE_GRMSA_Objects_%% (200m/300m/400m/500m/600m/700m/800m/900m)
+  - As Above, but for each range upto 900m. 
 
+- CE_BasicMilHangar
+  - Basic Military Hangar (Steel)
 
-
-CE_GRMSA_Surfaces
-CE_GRMSA_AmericaWorld
-
-CE_GRMSA_Markers
-CE_GRMSA_Objects
+#### Addons Required:
+```
+"CE_MAIN"
+```
