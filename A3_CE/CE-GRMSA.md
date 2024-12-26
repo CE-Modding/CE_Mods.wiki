@@ -37,10 +37,13 @@ Contains config and source-code for my American terrains
   - Generic, American themed CfgWorlds type.
 
 - CE_AmericaTropical
-  - Florida Keys / New Orleans themed CfgWorlds type.
+  - Florida Keys themed CfgWorlds type.
 
 - CE_AmericaArid
   - Arizona / New Mexico themed CfgWorlds type.
+
+- CE_AmericaSwamp
+  -  New Orleans themed CfgWorlds type.
 
 #### Addons Required:
 ```
