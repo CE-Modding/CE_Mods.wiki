@@ -31,16 +31,16 @@ Contains config and source-code for my American terrains
 
 #### Assets Provided:
 - CE_America
-  - Base worldName, is the parent CfgWorlds class.
+  - Base worldName is the parent CfgWorlds class (The following inherit from this)
 
-- CE_AmericaGeneral
-  - Generalised American themed CfgWorlds type.
+- CE_AmericaGeneric
+  - Generic, American themed CfgWorlds type.
 
 - CE_AmericaTropical
-  - Think Florida Keys / New Orleans themed CfgWorlds type.
+  - Florida Keys / New Orleans themed CfgWorlds type.
 
 - CE_AmericaArid
-  - Dry Desert-like themed CfgWorlds type.
+  - Arizona / New Mexico themed CfgWorlds type.
 
 #### Addons Required:
 ```
