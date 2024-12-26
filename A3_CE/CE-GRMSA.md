@@ -61,7 +61,8 @@ Contains config and source-code for my American terrains
 Project America - Objects: [Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)
 
 #### Permissions Obtained:
-Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, Clutter etc) ![Link](https://i.gyazo.com/355f1ed5e8064c4747c4ee8f5cef7951.png)
+Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, Clutter etc)  <br>
+![Link](https://i.gyazo.com/355f1ed5e8064c4747c4ee8f5cef7951.png)  <br>
 
 ### CE_GRMSA_Surfaces
 
@@ -82,18 +83,18 @@ Contains CfgLocationTypes and texture files, primarily to be used in terrains.
 
 #### Assets Provided:
 - CEloc_Helipad
-  - Is a Helipad / LZ Marker 
-  ![Link](https://i.imgur.com/hhvCLau.png)
+  - Is a Helipad / LZ Marker  <br>
+  ![Link](https://i.imgur.com/hhvCLau.png)  <br>
   - Appears in BLUFOR Blue.
 
 - CEloc_HeliService
-  - Is a Helicopter Servicing Area Marker 
-  ![Link](https://i.imgur.com/cBDOtas.png)
+  - Is a Helicopter Servicing Area Marker  <br>
+  ![Link](https://i.imgur.com/cBDOtas.png) <br>
   - Appears in White (As Shown In Image).
 
 - CEloc_Hospital
-  - Is a Hospital marker 
-  ![Link](https://i.imgur.com/16bKHTA.png)
+  - Is a Hospital marker  <br>
+  ![Link](https://i.imgur.com/16bKHTA.png) <br>
   - Appears in Back and White (As Shown In Image).
 
 - CEloc_MinorLocation
