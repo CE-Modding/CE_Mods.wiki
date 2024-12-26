@@ -82,15 +82,18 @@ Contains CfgLocationTypes and texture files, primarily to be used in terrains.
 
 #### Assets Provided:
 - CEloc_Helipad
-  - Is a Helipad / LZ Marker ![Link](https://i.imgur.com/hhvCLau.png)
+  - Is a Helipad / LZ Marker 
+  ![Link](https://i.imgur.com/hhvCLau.png)
   - Appears in BLUFOR Blue.
 
 - CEloc_HeliService
-  - Is a Helicopter Servicing Area Marker ![Link](https://i.imgur.com/cBDOtas.png)
+  - Is a Helicopter Servicing Area Marker 
+  ![Link](https://i.imgur.com/cBDOtas.png)
   - Appears in White (As Shown In Image).
 
 - CEloc_Hospital
-  - Is a Hospital marker ![Link](https://i.imgur.com/16bKHTA.png)
+  - Is a Hospital marker 
+  ![Link](https://i.imgur.com/16bKHTA.png)
   - Appears in Back and White (As Shown In Image).
 
 - CEloc_MinorLocation
