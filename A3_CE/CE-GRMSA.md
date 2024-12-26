@@ -58,7 +58,7 @@ Contains config and source-code for my American terrains
 "cnd_propspack"         <--- Project America - Objects
 ```
 
-Project America - Objects: [Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)
+Project America - Objects: [Mod Download Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)
 
 #### Permissions Obtained:
 Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, Clutter etc)  <br>
