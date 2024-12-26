@@ -60,6 +60,9 @@ Contains config and source-code for my American terrains
 
 Project America - Objects: [Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)
 
+#### Permissions Obtained:
+Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, Clutter etc) ![Link](https://i.gyazo.com/355f1ed5e8064c4747c4ee8f5cef7951.png)
+
 ### CE_GRMSA_Surfaces
 
 #### Description: 
