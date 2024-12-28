@@ -34,16 +34,16 @@ Contains config and source-code for my American terrains
   - Base worldName is the parent CfgWorlds class (The following inherit from this)
 
 - CE_AmericaGeneric
-  - Generic, American themed CfgWorlds type.
+  - Generic, American themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?pagename=Heiskell,_Tennessee&params=36_04_54_N_84_03_14_W_region:US-TN_type:city)
 
 - CE_AmericaTropical
-  - Florida Keys themed CfgWorlds type.
+  - Florida Keys themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?pagename=Monroe_County,_Florida&params=24.71_N_81.43_W_type:adm2nd_region:US-FL_source:UScensus1990)
 
 - CE_AmericaArid
-  - Arizona / New Mexico themed CfgWorlds type.
+  - Arizona / New Mexico themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?pagename=Dilkon,_Arizona&params=35_23_4_N_110_19_8_W_region:US_type:city)
 
 - CE_AmericaSwamp
-  -  New Orleans themed CfgWorlds type.
+  -  New Orleans themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?pagename=Lafitte,_Louisiana&params=29_40_39_N_90_06_19_W_type:city(1014)_region:US-LA)
 
 #### Addons Required:
 ```
