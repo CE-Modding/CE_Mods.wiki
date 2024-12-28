@@ -1,6 +1,6 @@
-## CE - Australian Defence Force
+## CE - Royal Australian Navy
 
-### CE_AUS_Navy
+### CE_RAN
 
 #### Description: 
 Is the parent mod, inherits from all other pbos to create the final faction config. 
@@ -9,10 +9,10 @@ Is the parent mod, inherits from all other pbos to create the final faction conf
 ```
 "CE_MAIN",
 "CE_Naval_Ships",
-"CE_AUS_Navy_FactionBase"
+"CE_RAN_FactionBase"
 ```
 
-### CE_AUS_Navy_FactionBase
+### CE_RAN_FactionBase
 
 #### Description:
 Provides groundwork for the Faction, including Weapons, Gear, Names etc.
@@ -35,10 +35,10 @@ Provides groundwork for the Faction, including Weapons, Gear, Names etc.
   - Provides Faction UI data (Flag and Marker).
 
 - The config itself
-  - Contains all CE_AUS_Navy base classes, copying 3CB Factions inheritance, adding their randomization attributes. 
+  - Contains all CE_RAN base classes, copying 3CB Factions inheritance, adding their randomization attributes. 
 
 
-### CE_AUS_Navy_VehicleBase
+### CE_RAN_VehicleBase
 
 #### Description: 
 Provides groundwork for vehicles used by the Faction.
