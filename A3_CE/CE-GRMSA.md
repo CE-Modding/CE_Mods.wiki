@@ -35,7 +35,7 @@ Contains config and source-code for my American terrains
 
 - CE_AmericaGeneric
   - Generic, American themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?pagename=Heiskell,_Tennessee&params=36_04_54_N_84_03_14_W_region:US-TN_type:city)
-  (Port Lavaca, Texas)[CE-GRM-Lavaca]
+    - [Port Lavaca, Texas](CE-GRM-Lavaca)
 
 - CE_AmericaTropical
   - Florida Keys themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?pagename=Monroe_County,_Florida&params=24.71_N_81.43_W_type:adm2nd_region:US-FL_source:UScensus1990)
