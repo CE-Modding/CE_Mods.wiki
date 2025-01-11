@@ -55,7 +55,8 @@ Contains config and source-code for my American terrains
 "Bro_FtPolk",           <--- Project America - Objects
 "Bro_Objects",          <--- Project America - Objects
 "WBG_objects",          <--- Project America - Objects
-"cnd_propspack"         <--- Project America - Objects
+"cnd_propspack",        <--- Project America - Objects
+"wbg_limestone"         <--- Project America - Limestone (Until the textures get moved to PA - Objects)
 ```
 
 Project America - Objects: [Mod Download Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)
@@ -67,7 +68,7 @@ Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, C
 ### CE_GRMSA_Surfaces
 
 #### Description: 
-Contains CfgSurfaces and textures files, soley to be used in terrains. 
+Contains surface & road texture files, soley to be used in terrains. 
 
 #### Addons Required:
 ```
