@@ -35,6 +35,7 @@ Contains config and source-code for my American terrains
 
 - CE_AmericaGeneric
   - Generic, American themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?pagename=Heiskell,_Tennessee&params=36_04_54_N_84_03_14_W_region:US-TN_type:city)
+  - Uses Pine Trees as its default Tree Type "t_pinussylvestris"
     - [Port Lavaca, Texas](CE-GRM-Lavaca)
 
 - CE_AmericaTropical
