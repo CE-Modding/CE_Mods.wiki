@@ -13,3 +13,18 @@ Contained Mods (With Permissions)
   - Attribution 4.0 International ![Link](https://i.gyazo.com/9ca35b2eeb2d8b9f36d755eb2b8dae01.png)
 - [Arma Realistic Map Assets V2](https://steamcommunity.com/sharedfiles/filedetails/?id=2982306133)
   - APL-ND with exception on Terrain Creation (Which is what this mod (GRMSLR) is used for) ![Link](https://i.gyazo.com/5d0e4335bd03f925fdcfecc9d26fbf19.png) 
+- [Rail Bridge](https://steamcommunity.com/sharedfiles/filedetails/?id=2858205476)
+  - "Free to use"
+- [E76 Objects](https://forums.bohemia.net/forums/topic/162730-applegate-community-project-wip/)
+  - Open Source files 
+    - [Part 1](https://steamcommunity.com/sharedfiles/filedetails/?id=1026766278) 
+    - [Part 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1080095382)
+  - Read the linked BI Forum post. 
+- [E76 Buildings](https://forums.bohemia.net/forums/topic/162730-applegate-community-project-wip/)
+  - Open Source files 
+    - [Part 1](https://steamcommunity.com/sharedfiles/filedetails/?id=965156430) 
+    - [Part 2](https://steamcommunity.com/workshop/filedetails/?id=965223074)
+  - Read the linked BI Forum post. 
+- [HAG Objects](https://steamcommunity.com/sharedfiles/filedetails/?id=1527490335)
+  - Open Source Files
+    - [Google Drive](https://drive.google.com/file/d/1SbQXwoEOkVvILoqz6TrZ2CC98yR0liBz/view)
