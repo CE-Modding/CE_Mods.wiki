@@ -1,6 +1,7 @@
 ## CE - GRM Studio (Assets)
 #### Description: 
-Contains all my personal terrain configs and owned assets. 
+Contains all my personal terrain configs and owned assets.  <br>
+This mod is published under my [APL-ND licence](https://github.com/Eagle-Studios/CE_Mods/blob/main/LicenseStrict.md) <br>
 
 
 ### CE_GRMSA_EuropeWorld
@@ -14,14 +15,15 @@ Contains config and source-code for my European terrains
 
 - CE_UK
   - UK themed CfgWorlds type
-  - Contains UK themed assets/roads/weather
+  - Contains UK worldData
 
 #### Addons Required:
 ```
 "CE_MAIN",
+"A3_Map_Data",
 "CE_GRMSA_Surfaces",
-"CE_GRMSA_Objects",
-"CE_GRMSA_Markers"
+"CE_GRMSA_Markers",
+"CE_GRMSA_Objects"
 ```
 
 ### CE_GRMSA_AmericaWorld
@@ -49,19 +51,18 @@ Contains config and source-code for my American terrains
 
 #### Addons Required:
 ```
+"A3_Map_Data",
+"A3_Map_Stratis",
 "CE_MAIN",
 "CE_GRMSA_Surfaces",
-"CE_GRMSA_Objects",
 "CE_GRMSA_Markers",
+"CE_GRMSA_Objects"
 "CE_GRMSLR_Master",     <--- For The American Buildings / Objects included
-"Bro_FtPolk",           <--- Project America - Objects
-"Bro_Objects",          <--- Project America - Objects
-"WBG_objects",          <--- Project America - Objects
-"cnd_propspack",        <--- Project America - Objects
-"wbg_limestone"         <--- Project America - Limestone (Until the textures get moved to PA - Objects)
 ```
 
-Project America - Objects: [Mod Download Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)
+Invidual Terrains may require the use of additional mods, such like: 
+- Project America - Objects
+[Mod Download Link](https://steamcommunity.com/workshop/filedetails/?id=2873450351)  <br>
 
 #### Permissions Obtained:
 Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, Clutter etc)  <br>
@@ -70,7 +71,8 @@ Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, C
 ### CE_GRMSA_Surfaces
 
 #### Description: 
-Contains surface & road texture files, soley to be used in terrains. 
+Contains surface & road texture files, soley to be used in terrains.  <br>
+Clutter has been mostly excluded, due to how GRM Studio handle surfaces and clutter (Makes them world/terrain specific).  <br>
 
 #### Addons Required:
 ```
@@ -78,6 +80,10 @@ Contains surface & road texture files, soley to be used in terrains.
 "A3_Map_Data",
 "A3_Map_Malden"
 ```
+
+#### Permissions Obtained:
+Scottish Highlands Terrain (@bigjilm) for the Corran textures and RVMATs.
+
 
 ### CE_GRMSA_Markers
 
@@ -120,13 +126,12 @@ Contains Personally Created (Or Bought) assets.
 #### Assets Provided:
 - CE_GRMSA_Objects_100m
   - Big Billboard with 100m written on it
-  - Ideal for use of Ranges.
-  - Also ha
+  - Ideal for use on Shooting Ranges.
 
 - CE_GRMSA_Objects_%% (200m/300m/400m/500m/600m/700m/800m/900m)
   - As Above, but for each range upto 900m. 
 
-- CE_BasicMilHangar
+- CE_BasicMilHangar **WIP**
   - Basic Military Hangar (Steel)
 
 #### Addons Required:
