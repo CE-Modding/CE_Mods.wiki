@@ -36,3 +36,7 @@ Contained Mods (With Permissions)
     - [Police Station](https://steamcommunity.com/sharedfiles/filedetails/?id=2516280387)
 - --JustMichael-- aka [Gulfcoast Islands](https://steamcommunity.com/sharedfiles/filedetails/?id=1617004814)
   - Permission for Assets to be pulled/used for my own terrains given via Discord ![Link](https://i.gyazo.com/8e01650de8aac7268bae37b092761395.png) 
+- [Advanced Train Simulator (ATS)](https://steamcommunity.com/workshop/filedetails/?id=891938535)
+  - Specifically added the A2 rail infrastructure, and the SD60 range.
+  - I have not, and will not add the rail controls etc.
+  - The MIT License, which allows user without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute the Software.
