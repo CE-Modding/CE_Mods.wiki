@@ -26,8 +26,8 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 [CE - Fire Support Plus](CE-FSP) --- [Mod Download Link]() <br>
 [CE - Generals](CE-Generals) --- [Mod Download Link]() <br>
 [CE - Terrains (Core)](CE-TC) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3368850834) <br>
-[CE - Terrains (Assets)](CE-TA) --- [Mod Download Link]() <br>
-[CE - Terrains (Libertad Assets Liberated)](CE-TLAL) --- [Mod Download Link]() <br>
+[CE - Terrains (Assets)](CE-TA) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3392260648) <br>
+[CE - Terrains (Libertad Assets Liberated)](CE-TLAL) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3422343036) <br>
 [CE - Updated Compats for Kimi HMDS](CE-HMDs) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3264532349) <br>
 [CE - KAT Chemical Extended](CE-KAT-ChemicalExtended) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2942916901) <br>
 [CE - MAIN](CE-MAIN) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3369381641) <br>
