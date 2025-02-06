@@ -1,4 +1,4 @@
-## CE - GRM Studio (Assets)
+## CE - Terrains (Core)
 #### Description: 
 Contains all my personal terrain configs and owned assets.  <br>
 This mod is published under my [APL-ND licence](https://github.com/Eagle-Studios/CE_Mods/blob/main/LicenseStrict.md) <br>
