@@ -1,6 +1,6 @@
 ## CE - Terrains (Libertad Assets Liberated)
 #### Description: 
-Contains assets from [Libertad](https://steamcommunity.com/sharedfiles/filedetails/?id=2734575927), which I have chosen to liberate to be included in my own asset pack.  <br>
+Contains assets from [Libertad](https://steamcommunity.com/sharedfiles/filedetails/?id=2734575927), which I have chosen to liberate, in order to be included in my own asset pack.  <br>
 The contents of this mod has been provided by Libertads' APL-SA licence
 ```
 Moonie  [author] 3 Nov, 2024 @ 5:06pm 
