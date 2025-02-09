@@ -145,22 +145,74 @@ Contains blank user texture files.
 Contains textures for Firing Ranges.
 
 #### Assets Provided:
-- CE_GRMSA_Objects_100m
- - Big Billboard with 100m written on it
- - Ideal for use on Shooting Ranges.
+- CE_Objects_XXXm
+ - Has 100m/200m/300m/400m/500m/600m/700m/800m/900m boards.
+ - Uses the Big Billboard as a base. 
+![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg) 
 
-- CE_GRMSA_Objects_%% (200m/300m/400m/500m/600m/700m/800m/900m)
- - As Above, but for each range upto 900m. 
-
-### CE_GRMSA_Objects_Airport (Config within CE_GRMSA_Objects)
+### CE_GRMSA_Objects_AirportAssets
 
 #### Description: 
-Contains Airport Assets.
+Contains various Airport assets.
+
+#### Assets Provided:
+  - High Level Lights
+    - CE_Airport_Lights_HighLevel_Floodlight_Off
+      - Is just the vanilla Airport lamp but with some tweaks
+    - CE_Airport_Lights_HighLevel_Floodlight_On
+      - Is just the vanilla Airport lamp but with some tweaks
+    - CE_Airport_Lights_HighLevel_Halogen_Off
+      - Is just the vanilla Halogen lamp but with some tweaks
+    - CE_Airport_Lights_HighLevel_Halogen_On
+      - Is just the vanilla Halogen lamp but with some tweaks
+
+  - Runway Lights
+    - CE_Airport_Lights_EdgeLight_White
+      - Is just the vanilla Edge Light but with some tweaks
+
+  - Taxiway Lights
+    - CE_Airport_Lights_EdgeLight_Blue
+      - Is just the vanilla Edge Light (Blue) but with some tweaks
+
+  - Medium Intensity Lights
+    "intensity=30;"
+    - CE_Airport_Lights_Inset_Green
+      - Is just the vanilla Flush Light (Green) but with some tweaks
+    - CE_Airport_Lights_Inset_Red
+      - Is just the vanilla Flush Light (Red) but with some tweaks
+    - CE_Airport_Lights_Inset_Yellow
+      - Is just the vanilla Flush Light (Yellow) but with some tweaks
+
+  - High Intensity Lights
+    "intensity=1000;"
+    - CE_Airport_Lights_Inset_Green_Bright
+      - Is the same as CE_Airport_Lights_Inset_Green but with much more intensive light.
+    - CE_Airport_Lights_Inset_Red_Bright
+      - Is the same as CE_Airport_Lights_Inset_Red but with much more intensive light.
+    - CE_Airport_Lights_Inset_Yellow_Bright
+      - Is the same as CE_Airport_Lights_Inset_Yellow but with much more intensive light.
+
+  - Precision Approach Path Indicator Lights
+    - CE_Airport_Lights_PAPI_FL
+      - Would be positioned Far Left, so the name now shows
+      - Is the same as vanilla PAPI_1 but with some tweaks
+    - CE_Airport_Lights_PAPI_ML
+      - Would be positioned Middle Left, so the name now shows
+      - Is the same as vanilla PAPI_2 but with some tweaks
+    - CE_Airport_Lights_PAPI_MR
+      - Would be positioned Middle Right, so the name now shows
+      - Is the same as vanilla PAPI_3 but with some tweaks
+    - CE_Airport_Lights_PAPI_FR
+      - Would be positioned Far Right, so the name now shows
+      - Is the same as vanilla PAPI_4 but with some tweaks
+
+### CE_GRMSA_Objects_AirportConcrete (Config within CE_GRMSA_Objects)
+
+#### Description: 
+Contains various Ribbed Concrete Airport surface assets.
   - These will look like CUP assets because they use the same source material (Arma 2 Op Arrowhead) source material.
     - You can access the sources here: [Arma Licensed Data Packages](https://www.bohemia.net/community/licenses/licensed-data-packages)
- ![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg)
-
-I have also unhidden the various Airport assets that are contained within A3's files. 
+ ![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg) 
 
 #### Assets Provided:
 - Aprons (Beton in Arma bc Czech)
@@ -191,7 +243,8 @@ I have also unhidden the various Airport assets that are contained within A3's f
 ### CE_GRMSA_Objects_AirportAsphalt (Config within CE_GRMSA_Objects)
 
 #### Description: 
-The same as above (CE_GRMSA_Objects_Airport) but surface is changed to a dark/fresh asphalt. <br>
+Contains various Asphalt Airport surface assets. <br>
+Provides the same as CE_GRMSA_Objects_AirportConcrete but with Asphalt surfaces. <br>
 Classnames use CE_AirportAsphalt_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 Asphalt Texture came from [E76_Roads](CE-TA) 
  ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg)
