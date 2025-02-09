@@ -209,10 +209,10 @@ Contains various Airport assets.
 ### CE_GRMSA_Objects_AirportConcrete (Config within CE_GRMSA_Objects)
 
 #### Description: 
-Contains various Ribbed Concrete Airport surface assets.
+Contains various Ribbed Concrete Airport surface assets. <br>
+![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg) <br>
   - These will look like CUP assets because they use the same source material (Arma 2 Op Arrowhead) source material.
-    - You can access the sources here: [Arma Licensed Data Packages](https://www.bohemia.net/community/licenses/licensed-data-packages) <br>
- ![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg) <br>
+    - You can access the sources here: [Arma Licensed Data Packages](https://www.bohemia.net/community/licenses/licensed-data-packages)
 
 #### Assets Provided:
 - Aprons (Beton in Arma bc Czech)
@@ -244,10 +244,11 @@ Contains various Ribbed Concrete Airport surface assets.
 
 #### Description: 
 Contains various Asphalt Airport surface assets. <br>
+![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
 Provides the same as CE_GRMSA_Objects_AirportConcrete but with Asphalt surfaces. <br>
 Classnames use CE_AirportAsphalt_XXXX (i.e CE_AirportAsphalt_Apron). <br>
-Asphalt Texture came from [E76_Roads](CE-TA) <br>
- ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
+Asphalt Texture came from [E76_Roads](CE-TA)
+
 
 
 
