@@ -83,24 +83,11 @@ Clutter has been mostly excluded, due to how GRM Studio handle surfaces and clut
 ```
 
 #### Permissions Obtained:
-Scottish Highlands Terrain (@bigjilm) for the Corran textures and RVMATs.
-[Libertad](CE-TLAL) for the Surface Textures
+Surface Textures have come from a variety of sources, the mods below have been some of the sources. 
+[Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
+[Libertad](CE-TLAL).
+[Northern Takistan](https://steamcommunity.com/sharedfiles/filedetails/?id=2829330653).
 
-### CE_GRMSA_Surfaces_Decals
-
-#### Description: 
-Within CE_GRMSA_Surfaces, there is also a config for Decals. This primarily adds terrain specific decals.
-
-#### Assets Provided:
-- CE_GRMSA_RunwayHeading_28
-  - Is literally just a '28' styled with ICAO Font, coloured in ICAO approved yellow. 
-
-#### Addons Required:
-```
-"CE_MAIN",
-"CE_GRMSA_Surfaces",
-"CE_GRMSA_Objects"
-```
 ### CE_GRMSA_Markers
 
 #### Description: 
@@ -139,6 +126,24 @@ Contains CfgLocationTypes and texture files, primarily to be used in terrains.
 #### Description: 
 Contains Personally Created (Or Bought) assets.
 
+#### Addons Required:
+```
+"CE_MAIN"
+```
+### CE_GRMSA_Objects_UserTexturePack (Config within CE_GRMSA_Objects)
+
+#### Description: 
+Contains blank user texture files.
+
+#### Assets Provided:
+- [UserTexturePack](https://steamcommunity.com/sharedfiles/filedetails/?id=2230748647)
+ - I have expanded this to include rotated p3ds that function as surface decals.
+
+### CE_GRMSA_Objects_FiringRanges (Config within CE_GRMSA_Objects)
+
+#### Description: 
+Contains textures for Firing Ranges.
+
 #### Assets Provided:
 - CE_GRMSA_Objects_100m
  - Big Billboard with 100m written on it
@@ -147,10 +152,60 @@ Contains Personally Created (Or Bought) assets.
 - CE_GRMSA_Objects_%% (200m/300m/400m/500m/600m/700m/800m/900m)
  - As Above, but for each range upto 900m. 
 
-- [UserTexturePack](https://steamcommunity.com/sharedfiles/filedetails/?id=2230748647)
- - I have expanded this to include rotated p3ds that function as surface decals
+### CE_GRMSA_Objects_Airport (Config within CE_GRMSA_Objects)
 
-#### Addons Required:
-```
-"CE_MAIN"
-```
+#### Description: 
+Contains Airport Assets.
+  - These will look like CUP assets because they use the same source material (Arma 2 Op Arrowhead) source material.
+    - You can access the sources here: [Arma Licensed Data Packages](https://www.bohemia.net/community/licenses/licensed-data-packages)
+ ![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg)
+
+I have also unhidden the various Airport assets that are contained within A3's files. 
+
+#### Assets Provided:
+- Aprons (Beton in Arma bc Czech)
+  - CE_Airport_Apron_Left
+  - CE_Airport_Apron
+  - CE_Airport_Apron_Right
+  - CE_Airport_Apron_Box
+
+- Runways (Dráha in Arma bc Czech)
+  - CE_Airport_Runway_Long
+  - CE_Airport_Runway_Short
+  - CE_Airport_Runway_Skidmarks_Aiming
+  - CE_Airport_Runway_Skidmarks_Middle
+  - CE_Airport_Runway_Skidmarks_Touchdown
+  - CE_Airport_Runway_End_Threshold_Blank
+
+- Taxiways (Pojezdová aka 'Poj' in Arma bc Czech)
+  - CE_Airport_Taxiway_End
+  - CE_Airport_Taxiway_Left_End
+  - CE_Airport_Taxiway_Left_Turn
+  - CE_Airport_Taxiway_Long
+  - CE_Airport_Taxiway_Medium
+  - CE_Airport_Taxiway_Right_End
+  - CE_Airport_Taxiway_Right_Turn
+  - CE_Airport_Taxiway_Short
+  - CE_Airport_Taxiway_Tcross_Turn
+
+### CE_GRMSA_Objects_AirportAsphalt (Config within CE_GRMSA_Objects)
+
+#### Description: 
+The same as above (CE_GRMSA_Objects_Airport) but surface is changed to a dark/fresh asphalt. <br>
+Classnames use CE_AirportAsphalt_XXXX (i.e CE_AirportAsphalt_Apron). <br>
+Asphalt Texture came from [E76_Roads](CE-TA) 
+ ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
