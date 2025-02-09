@@ -148,7 +148,7 @@ Contains textures for Firing Ranges.
 - CE_Objects_XXXm
  - Has 100m/200m/300m/400m/500m/600m/700m/800m/900m boards.
  - Uses the Big Billboard as a base. 
-![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg) 
+![Link](https://i.gyazo.com/bf2f0cd4b97d182388c91f9f202734f5.jpg) 
 
 ### CE_GRMSA_Objects_AirportAssets
 
