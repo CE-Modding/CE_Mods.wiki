@@ -230,18 +230,19 @@ Contains various Ribbed Concrete Airport surface assets. <br>
   - CE_AirportRibbedConcrete_Runway_End_Threshold_Blank
     - This texture can be manipulated via hiddenSelectionsTextures in order to add a custom runway heading.
     - Make sure you add a custom class, instead of overwriting the _Blank class!
-      ``` hiddenSelections[]=
-		{
-			"usertexture_heading",
-			"usertexture_threshold"
-		};
-		hiddenSelectionsTextures[]=
-		{
-			"ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_heading_blank_ca.paa", <-- Add your file in here!
-			"ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_threshold_ca.paa"
-		};
     ```
-    ![Link](https://i.gyazo.com/56dd2ac789b469e3fe5e43839013229e.jpg)
+      hiddenSelections[]=
+      {
+        "usertexture_heading",
+        "usertexture_threshold"
+      };
+      hiddenSelectionsTextures[]=
+      {
+        "ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_heading_blank_ca.paa", <-- Add your file in here!
+        "ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_threshold_ca.paa"
+      };
+    ```
+    ![Link](https://i.gyazo.com/56dd2ac789b469e3fe5e43839013229e.jpg) <br>
 
 - Taxiways (Pojezdová aka 'Poj' in Arma bc Czech)
   - CE_AirportRibbedConcrete_Taxiway_End
