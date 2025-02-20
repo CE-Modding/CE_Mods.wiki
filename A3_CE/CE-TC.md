@@ -206,7 +206,7 @@ Contains various Airport assets.
       - Would be positioned Far Right, so the name now shows
       - Is the same as vanilla PAPI_4 but with some tweaks
 
-### CE_GRMSA_Objects_AirportConcrete (Config within CE_GRMSA_Objects)
+### CE_GRMSA_Objects_AirportRibbedConcrete (Config within CE_GRMSA_Objects)
 
 #### Description: 
 Contains various Ribbed Concrete Airport surface assets. <br>
@@ -216,45 +216,93 @@ Contains various Ribbed Concrete Airport surface assets. <br>
 
 #### Assets Provided:
 - Aprons (Beton in Arma bc Czech)
-  - CE_Airport_Apron_Left
-  - CE_Airport_Apron
-  - CE_Airport_Apron_Right
-  - CE_Airport_Apron_Box
+  - CE_AirportRibbedConcrete_Apron_Left
+  - CE_AirportRibbedConcrete_Apron
+  - CE_AirportRibbedConcrete_Apron_Right
+  - CE_AirportRibbedConcrete_Apron_Box
 
 - Runways (Dráha in Arma bc Czech)
-  - CE_Airport_Runway_Long
-  - CE_Airport_Runway_Short
-  - CE_Airport_Runway_Skidmarks_Aiming
-  - CE_Airport_Runway_Skidmarks_Middle
-  - CE_Airport_Runway_Skidmarks_Touchdown
-  - CE_Airport_Runway_End_Threshold_Blank
+  - CE_AirportRibbedConcrete_Runway_Long
+  - CE_AirportRibbedConcrete_Runway_Short
+  - CE_AirportRibbedConcrete_Runway_Skidmarks_Aiming
+  - CE_AirportRibbedConcrete_Runway_Skidmarks_Middle
+  - CE_AirportRibbedConcrete_Runway_Skidmarks_Touchdown
+  - CE_AirportRibbedConcrete_Runway_End_Threshold_Blank
+    - This texture can be manipulated via hiddenSelectionsTextures in order to add a custom runway heading.
+    - Make sure you add a custom class, instead of overwriting the _Blank class!
+      ``` hiddenSelections[]=
+		{
+			"usertexture_heading",
+			"usertexture_threshold"
+		};
+		hiddenSelectionsTextures[]=
+		{
+			"ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_heading_blank_ca.paa", <-- Add your file in here!
+			"ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_threshold_ca.paa"
+		};
+    ```
+    ![Link](https://i.gyazo.com/56dd2ac789b469e3fe5e43839013229e.jpg)
 
 - Taxiways (Pojezdová aka 'Poj' in Arma bc Czech)
-  - CE_Airport_Taxiway_End
-  - CE_Airport_Taxiway_Left_End
-  - CE_Airport_Taxiway_Left_Turn
-  - CE_Airport_Taxiway_Long
-  - CE_Airport_Taxiway_Medium
-  - CE_Airport_Taxiway_Right_End
-  - CE_Airport_Taxiway_Right_Turn
-  - CE_Airport_Taxiway_Short
-  - CE_Airport_Taxiway_Tcross_Turn
+  - CE_AirportRibbedConcrete_Taxiway_End
+  - CE_AirportRibbedConcrete_Taxiway_Left_End
+  - CE_AirportRibbedConcrete_Taxiway_Left_Turn
+  - CE_AirportRibbedConcrete_Taxiway_Long
+  - CE_AirportRibbedConcrete_Taxiway_Medium
+  - CE_AirportRibbedConcrete_Taxiway_Right_End
+  - CE_AirportRibbedConcrete_Taxiway_Right_Turn
+  - CE_AirportRibbedConcrete_Taxiway_Short
+  - CE_AirportRibbedConcrete_Taxiway_Tcross_Turn
 
 ### CE_GRMSA_Objects_AirportAsphalt (Config within CE_GRMSA_Objects)
 
 #### Description: 
 Contains various Asphalt Airport surface assets. <br>
 ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
-Provides the same as CE_GRMSA_Objects_AirportConcrete but with Asphalt surfaces. <br>
+Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with Asphalt surfaces. <br>
+Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportAsphalt_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 Asphalt Texture came from [E76_Roads](CE-TA)
 
+### CE_GRMSA_Objects_AirportConcrete (Config within CE_GRMSA_Objects)
 
+#### Description: 
+Contains various Concrete Airport surface assets. <br>
+![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
+Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with Smooth Concrete surfaces. <br>
+Also provides the same ability to manipulate the Threshold heading texture. <br>
+Classnames use CE_AirportConcrete_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 
+### CE_GRMSA_Objects_AirportWhiteGravel (Config within CE_GRMSA_Objects)
 
+#### Description: 
+Contains various White Gravel Airport surface assets. <br>
+![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
+Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with White-Gravelled surfaces. <br>
+Also provides the same ability to manipulate the Threshold heading texture. <br>
+Classnames use CE_AirportWhiteGravel_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 
+### CE_GRMSA_Objects_AirportDarkRibbedConcrete (Config within CE_GRMSA_Objects)
 
+#### Description: 
+Contains various Dark Ribbed Concrete Airport surface assets. <br>
+![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
+Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with a Darker surface. <br>
+Also provides the same ability to manipulate the Threshold heading texture. <br>
+Classnames use CE_AirportDarkRibbedConcrete_XXXX (i.e CE_AirportAsphalt_Apron). <br>
+Dark Ribbed Concrete Texture came from Arma 3 APEX, it's the Tanoa Runway Texture. <br>
+![Link](https://i.gyazo.com/b3c1d3758a069ec7cc1b63941e3c9589.jpg) <br>
 
+### CE_GRMSA_Objects_AirportConcreteBlocks (Config within CE_GRMSA_Objects)
+
+#### Description: 
+Contains various Dark Concrete Blocks Airport surface assets. <br>
+![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
+Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with a Concrete Block surface. <br>
+Also provides the same ability to manipulate the Threshold heading texture. <br>
+Classnames use CE_AirportDarkConcreteBlocks_XXXX (i.e CE_AirportAsphalt_Apron). <br>
+Dark Ribbed Concrete Texture came from Arma 3 APEX, it's the Tanoan Elevated Runway Texture. <br>
+![Link](https://i.gyazo.com/25e25be31bb5ccaea8fd7269a9ab66e4.jpg) <br>
 
 
 
