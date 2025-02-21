@@ -254,6 +254,8 @@ Contains various Ribbed Concrete Airport surface assets. <br>
   - CE_AirportRibbedConcrete_Taxiway_Right_Turn
   - CE_AirportRibbedConcrete_Taxiway_Short
   - CE_AirportRibbedConcrete_Taxiway_Tcross_Turn
+  - CE_AirportRibbedConcrete_Taxiway_HoldPosition
+  - CE_AirportRibbedConcrete_Taxiway_ILSHoldPosition
 
 ### CE_GRMSA_Objects_AirportAsphalt (Config within CE_GRMSA_Objects)
 
