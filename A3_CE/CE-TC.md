@@ -265,7 +265,7 @@ Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportAsphalt_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 Asphalt Texture came from [E76_Roads](CE-TA)
 
-### CE_GRMSA_Objects_AirportConcrete (Config within CE_GRMSA_Objects)
+### CE_GRMSA_Objects_AirportConcrete (Config within CE_GRMSA_Objects) -- UNDER CONSTRUCTION --
 
 #### Description: 
 Contains various Concrete Airport surface assets. <br>
@@ -274,7 +274,7 @@ Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with Smooth Conc
 Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportConcrete_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 
-### CE_GRMSA_Objects_AirportWhiteGravel (Config within CE_GRMSA_Objects)
+### CE_GRMSA_Objects_AirportWhiteGravel (Config within CE_GRMSA_Objects) -- UNDER CONSTRUCTION --
 
 #### Description: 
 Contains various White Gravel Airport surface assets. <br>
@@ -287,14 +287,14 @@ Classnames use CE_AirportWhiteGravel_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 
 #### Description: 
 Contains various Dark Ribbed Concrete Airport surface assets. <br>
-![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
+![Link](https://i.gyazo.com/ac688655c748c274184b0654ed329df1.jpg) <br>
 Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with a Darker surface. <br>
 Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportDarkRibbedConcrete_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 Dark Ribbed Concrete Texture came from Arma 3 APEX, it's the Tanoa Runway Texture. <br>
 ![Link](https://i.gyazo.com/b3c1d3758a069ec7cc1b63941e3c9589.jpg) <br>
 
-### CE_GRMSA_Objects_AirportConcreteBlocks (Config within CE_GRMSA_Objects)
+### CE_GRMSA_Objects_AirportConcreteBlocks (Config within CE_GRMSA_Objects) -- UNDER CONSTRUCTION --
 
 #### Description: 
 Contains various Dark Concrete Blocks Airport surface assets. <br>
