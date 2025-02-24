@@ -8,12 +8,13 @@ Provides various aviation munitions, that are able to be fitted to most aircraft
 #### Assets Provided:
 - (CE) Air-Launched Cruise Missile (ALCM)
   - Is literally just a Mk.41 VLS Cruise Missile.
-  - Uses the R-77 Model from RHS AFRF to be smaller in size. 
+  - Uses the R-77 Model from RHS AFRF to be smaller in size. (Proper model is in the works!)
   - Has some stats changed to be more suitable as a proper ALCM. 
 
-- (CE) AGM-114L SEAD
+- (CE) AGM-114L HARM
   - Is a Radar Guided AGM-114L for use in SEAD operations.
-  - Built for realism purposes, as technically in Arma 3 any Anti-Vehicle missile can be used against Radars; though this AGM has better range and firepower, ideal for pop-up attacks. 
+  - Built for realism purposes, as technically in Arma 3 any Anti-Vehicle missile can be used against Radars; though this AGM has better range and firepower, ideal for pop-up attacks.
+  - Pylon carries 2 Missiles. 
  
 - (CE) AGM-89E HARM
   -  Is a Radar Guided Missile for use in SEAD operations.
@@ -29,28 +30,32 @@ Provides various aviation munitions, that are able to be fitted to most aircraft
 
 - (RHS) GAU19 (MELB) [SLAP/T]
   - Overwrites the displayname to reflect ammo change (MELB) "GAU-19/A (SLAP/T)".
-  - Uses custom SLAP/T ammo
+  - Uses *custom* SLAP/T ammo
+  - ONLY useable on the RHS AH-6
 
 - (CE) GAU19 (MELB) [HEIAP/T]
   - Inherits from above.
   - Changes displayname to reflect ammo change "GAU-19/A (HEIAP/T)".
-  - Uses custom HEIAP/T ammo.
+  - Uses *custom* HEIAP/T ammo.
+  - ONLY useable on the RHS AH-6
 
 - (CE) GAU19 Gunpod [SLAP/T]
   - Same concept as 50cal Gunpod, but with a GAU19.
-  - Uses custom SLAP/T ammo.
+  - Uses *custom* SLAP/T ammo.
 
 - (CE) GAU19 Gunpod [HEIAP/T]
   - Same concept as 50cal Gunpod, but with a GAU19.
-  - Uses custom HEIAP/T ammo.
+  - Uses *custom* HEIAP/T ammo.
  
 - (RHS) M134 (MELB) [AP/T]
-  - Overwrites the displayname for the RHS M134 (MELB) "GAU-19/A (AP/T)".
+  - Overwrites the displayname for the RHS M134 (MELB) "M134 (AP/T)".
   - Uses default RHS AP/T ammo.
+  - ONLY useable on the RHS AH-6
 
 - (CE) M134 (MELB) [SLAP/T]
-  - Overwrites the displayname for the RHS M134 (MELB) "GAU-19/A (SLAP/T)".
-  - Uses custom SLAP/T ammo.
+  - Overwrites the displayname for the RHS M134 (MELB) "M134 (SLAP/T)".
+  - Uses *custom* SLAP/T ammo.
+  - ONLY useable on the RHS AH-6
 
 - (CE) M134 Gunpod [AP/T]
   - Same concept as 50cal Gunpod, but with a M134.
@@ -58,14 +63,13 @@ Provides various aviation munitions, that are able to be fitted to most aircraft
 
 - (CE) M134 Gunpod [SLAP/T]
   - Same concept as 50cal Gunpod, but with a M134.
-  - Uses custom SLAP/T ammo.
+  - Uses *custom* SLAP/T ammo.
 
 #### Addons Required:
 ```
 "rhsusf_main",
 "rhsusf_c_airweapons",
 "rhsusf_c_heavyweapons",
-"ace_hellfire",
 "CE_MAIN"
 ```
 
