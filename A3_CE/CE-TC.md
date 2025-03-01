@@ -214,6 +214,7 @@ Contains various Ribbed Concrete Airport surface assets. <br>
 ![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg) <br>
   - These will look like CUP assets because they use the same source material (Arma 2 Op Arrowhead) source material.
     - You can access the sources here: [Arma Licensed Data Packages](https://www.bohemia.net/community/licenses/licensed-data-packages)
+Filepaths for surfaces can be found at [CE - Terrains (Core) Filepaths](CE-TC-Filepaths) <br>
 
 #### Assets Provided:
 - Aprons (Beton in Arma bc Czech)
