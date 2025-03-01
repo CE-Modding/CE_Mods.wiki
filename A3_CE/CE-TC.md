@@ -73,6 +73,7 @@ Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, C
 #### Description: 
 Contains surface & road texture files, soley to be used in terrains. <br>
 Clutter has been mostly excluded, due to how GRM Studio handle surfaces and clutter (Makes them world/terrain specific). <br>
+Filepaths for surfaces can be found at [CE-TC-Filepaths] <br>
 
 #### Addons Required:
 ```
