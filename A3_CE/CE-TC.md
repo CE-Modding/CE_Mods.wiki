@@ -4,7 +4,7 @@ Contains all my personal terrain configs and owned assets. <br>
 This mod is published under my [APL-ND licence](https://github.com/Eagle-Studios/CE_Mods/blob/main/LicenseStrict.md) <br>
 
 
-### CE_GRMSA_EuropeWorld
+### CE_EuropeWorld
 
 #### Description: 
 Contains config and source-code for my European terrains
@@ -21,12 +21,36 @@ Contains config and source-code for my European terrains
 ```
 "CE_MAIN",
 "A3_Map_Data",
-"CE_GRMSA_Surfaces",
-"CE_GRMSA_Markers",
-"CE_GRMSA_Objects"
+"CE_GroundSurfaces",
+"CE_RoadSurfaces",
+"CE_Markers",
+"CE_Objects"
 ```
 
-### CE_GRMSA_AmericaWorld
+### CE_EuropeWorld_Winter
+
+#### Description: 
+Contains config and source-code for my European (Winter) terrains
+
+#### Assets Provided:
+- CE_EuropeWinter
+ - Base worldName, is the parent CfgWorlds class.
+
+- CE_WinterNorway
+ - Winter themed CfgWorlds type
+ - Contains Norway worldData
+
+#### Addons Required:
+```
+"CE_MAIN",
+"A3_Map_Data",
+"CE_GroundSurfaces",
+"CE_RoadSurfaces",
+"CE_Markers",
+"CE_Objects"
+```
+
+### CE_AmericaWorld
 
 #### Description: 
 Contains config and source-code for my American terrains
@@ -54,10 +78,11 @@ Contains config and source-code for my American terrains
 "A3_Map_Data",
 "A3_Map_Stratis",
 "CE_MAIN",
-"CE_GRMSA_Surfaces",
-"CE_GRMSA_Markers",
-"CE_GRMSA_Objects"
-"CE_GRMSLR_Master",   <--- For The American Buildings / Objects included
+"CE_GroundSurfaces",
+"CE_RoadSurfaces",
+"CE_Markers",
+"CE_Objects"
+"CE_TA_Master"   <--- For The American Buildings / Objects included
 ```
 
 Invidual Terrains may require the use of additional mods, such like: 
@@ -68,12 +93,11 @@ Invidual Terrains may require the use of additional mods, such like:
 Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, Clutter etc) <br>
 ![Link](https://i.gyazo.com/355f1ed5e8064c4747c4ee8f5cef7951.png) <br>
 
-### CE_GRMSA_Surfaces
+### CE_GroundSurfaces
 
 #### Description: 
-Contains surface & road texture files, soley to be used in terrains. <br>
-Clutter has been mostly excluded, due to how GRM Studio handle surfaces and clutter (Makes them world/terrain specific). <br>
-Filepaths for surfaces can be found at [CE - Terrains (Core) Filepaths](CE-TC-Filepaths) <br>
+Contains surface texture files, soley to be used in terrains. <br>
+Filepaths for surfaces can be found at [Filepaths](CE-Filepaths) <br>
 
 #### Addons Required:
 ```
@@ -84,12 +108,30 @@ Filepaths for surfaces can be found at [CE - Terrains (Core) Filepaths](CE-TC-Fi
 ```
 
 #### Permissions Obtained:
-Surface Textures have come from a variety of sources, the mods below have been some of the sources. 
-[Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
-[Libertad](CE-TLAL).
-[Northern Takistan](https://steamcommunity.com/sharedfiles/filedetails/?id=2829330653).
+Surface Textures have come from a variety of sources, the mods below have been some of the sources:
+- [Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
+- [Libertad](CE-TLAL).
+- [Northern Takistan](https://steamcommunity.com/sharedfiles/filedetails/?id=2829330653).
 
-### CE_GRMSA_Markers
+### CE_RoadSurfaces
+
+#### Description: 
+Contains road texture files, soley to be used in terrains. <br>
+Filepaths for roads can be found at [Filepaths](CE-Filepaths) <br>
+
+#### Addons Required:
+```
+"CE_MAIN",
+"A3_Map_Data",
+"A3_Map_Data_Exp",
+"A3_Map_Malden"
+```
+
+#### Permissions Obtained:
+Road Textures have come from a variety of sources, the mods below have been some of the sources:
+- [Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
+
+### CE_Markers
 
 #### Description: 
 Contains CfgLocationTypes and texture files, primarily to be used in terrains. 
@@ -122,7 +164,7 @@ Contains CfgLocationTypes and texture files, primarily to be used in terrains.
 "A3_UI_F"
 ```
 
-### CE_GRMSA_Objects
+### CE_Objects
 
 #### Description: 
 Contains Personally Created (Or Bought) assets.
@@ -131,7 +173,7 @@ Contains Personally Created (Or Bought) assets.
 ```
 "CE_MAIN"
 ```
-### CE_GRMSA_Objects_UserTexturePack (Config within CE_GRMSA_Objects)
+### CE_Objects_UserTexturePack (Config within CE_Objects)
 
 #### Description: 
 Contains blank user texture files.
@@ -140,7 +182,7 @@ Contains blank user texture files.
 - [UserTexturePack](https://steamcommunity.com/sharedfiles/filedetails/?id=2230748647)
  - I have expanded this to include rotated p3ds that function as surface decals.
 
-### CE_GRMSA_Objects_FiringRanges (Config within CE_GRMSA_Objects)
+### CE_Objects_FiringRanges (Config within CE_Objects)
 
 #### Description: 
 Contains textures for Firing Ranges.
@@ -149,9 +191,10 @@ Contains textures for Firing Ranges.
 - CE_Objects_XXXm
  - Has 100m/200m/300m/400m/500m/600m/700m/800m/900m boards.
  - Uses the Big Billboard as a base. <br>
+Filepaths for the images can be found at [Filepaths](CE-Filepaths) <br>
 ![Link](https://i.gyazo.com/bf2f0cd4b97d182388c91f9f202734f5.jpg) <br>
 
-### CE_GRMSA_Objects_AirportAssets
+### CE_Objects_AirportAssets
 
 #### Description: 
 Contains various Airport assets.
@@ -207,14 +250,13 @@ Contains various Airport assets.
       - Would be positioned Far Right, so the name now shows
       - Is the same as vanilla PAPI_4 but with some tweaks
 
-### CE_GRMSA_Objects_AirportRibbedConcrete (Config within CE_GRMSA_Objects)
+### CE_Objects_AirportRibbedConcrete (Config within CE_Objects)
 
 #### Description: 
 Contains various Ribbed Concrete Airport surface assets. <br>
 ![Link](https://i.gyazo.com/f001acd378c0f374651d9bd7930be91f.jpg) <br>
   - These will look like CUP assets because they use the same source material (Arma 2 Op Arrowhead) source material.
     - You can access the sources here: [Arma Licensed Data Packages](https://www.bohemia.net/community/licenses/licensed-data-packages)
-Filepaths for surfaces can be found at [CE - Terrains (Core) Filepaths](CE-TC-Filepaths) <br>
 
 #### Assets Provided:
 - Aprons (Beton in Arma bc Czech)
@@ -230,21 +272,8 @@ Filepaths for surfaces can be found at [CE - Terrains (Core) Filepaths](CE-TC-Fi
   - CE_AirportRibbedConcrete_Runway_Skidmarks_Middle
   - CE_AirportRibbedConcrete_Runway_Skidmarks_Touchdown
   - CE_AirportRibbedConcrete_Runway_End_Threshold_Blank
-    - This texture can be manipulated via hiddenSelectionsTextures in order to add a custom runway heading.
+    - This texture can be manipulated via hiddenSelectionsTextures in order to add a custom runway heading. See [Hidden Selections](CE-HiddenSelections) for more information
     - Make sure you add a custom class, instead of overwriting the _Blank class!
-    ```
-      hiddenSelections[]=
-      {
-        "usertexture_heading",
-        "usertexture_threshold"
-      };
-      hiddenSelectionsTextures[]=
-      {
-        "ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_heading_blank_ca.paa", <-- Add your file in here!
-        "ce_grmsa_objects\data\airportribbedconcrete\runway\data\runway_end_threshold_ca.paa"
-      };
-    ```
-    ![Link](https://i.gyazo.com/56dd2ac789b469e3fe5e43839013229e.jpg) <br>
 
 - Taxiways (Pojezdová aka 'Poj' in Arma bc Czech)
   - CE_AirportRibbedConcrete_Taxiway_End
@@ -259,51 +288,51 @@ Filepaths for surfaces can be found at [CE - Terrains (Core) Filepaths](CE-TC-Fi
   - CE_AirportRibbedConcrete_Taxiway_HoldPosition
   - CE_AirportRibbedConcrete_Taxiway_ILSHoldPosition
 
-### CE_GRMSA_Objects_AirportAsphalt (Config within CE_GRMSA_Objects)
+### CE_Objects_AirportAsphalt (Config within CE_Objects)
 
 #### Description: 
 Contains various Asphalt Airport surface assets. <br>
 ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
-Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with Asphalt surfaces. <br>
+Provides the same as CE_Objects_AirportRibbedConcrete but with Asphalt surfaces. <br>
 Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportAsphalt_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 Asphalt Texture came from [E76_Roads](CE-TA)
 
-### CE_GRMSA_Objects_AirportConcrete (Config within CE_GRMSA_Objects) -- UNDER CONSTRUCTION --
+### CE_Objects_AirportConcrete (Config within CE_Objects) -- UNDER CONSTRUCTION --
 
 #### Description: 
 Contains various Concrete Airport surface assets. <br>
 ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
-Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with Smooth Concrete surfaces. <br>
+Provides the same as CE_Objects_AirportRibbedConcrete but with Smooth Concrete surfaces. <br>
 Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportConcrete_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 
-### CE_GRMSA_Objects_AirportWhiteGravel (Config within CE_GRMSA_Objects) -- UNDER CONSTRUCTION --
+### CE_Objects_AirportWhiteGravel (Config within CE_Objects) -- UNDER CONSTRUCTION --
 
 #### Description: 
 Contains various White Gravel Airport surface assets. <br>
 ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
-Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with White-Gravelled surfaces. <br>
+Provides the same as CE_Objects_AirportRibbedConcrete but with White-Gravelled surfaces. <br>
 Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportWhiteGravel_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 
-### CE_GRMSA_Objects_AirportDarkRibbedConcrete (Config within CE_GRMSA_Objects)
+### CE_Objects_AirportDarkRibbedConcrete (Config within CE_Objects)
 
 #### Description: 
 Contains various Dark Ribbed Concrete Airport surface assets. <br>
 ![Link](https://i.gyazo.com/ac688655c748c274184b0654ed329df1.jpg) <br>
-Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with a Darker surface. <br>
+Provides the same as CE_Objects_AirportRibbedConcrete but with a Darker surface. <br>
 Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportDarkRibbedConcrete_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 Dark Ribbed Concrete Texture came from Arma 3 APEX, it's the Tanoa Runway Texture. <br>
 ![Link](https://i.gyazo.com/b3c1d3758a069ec7cc1b63941e3c9589.jpg) <br>
 
-### CE_GRMSA_Objects_AirportConcreteBlocks (Config within CE_GRMSA_Objects) -- UNDER CONSTRUCTION --
+### CE_Objects_AirportConcreteBlocks (Config within CE_Objects) -- UNDER CONSTRUCTION --
 
 #### Description: 
 Contains various Dark Concrete Blocks Airport surface assets. <br>
 ![Link](https://i.gyazo.com/4a0e7efdefaadc71f4fe79c97417da9d.jpg) <br>
-Provides the same as CE_GRMSA_Objects_AirportRibbedConcrete but with a Concrete Block surface. <br>
+Provides the same as CE_Objects_AirportRibbedConcrete but with a Concrete Block surface. <br>
 Also provides the same ability to manipulate the Threshold heading texture. <br>
 Classnames use CE_AirportDarkConcreteBlocks_XXXX (i.e CE_AirportAsphalt_Apron). <br>
 Dark Ribbed Concrete Texture came from Arma 3 APEX, it's the Tanoan Elevated Runway Texture. <br>
