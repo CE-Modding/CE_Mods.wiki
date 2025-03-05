@@ -1,7 +1,8 @@
 ## CE - Terrains (Core) Filepaths
 #### Description: 
 Contains all the relevant file paths (Roads, Surfaces etc). <br>
-This mod is published under my [APL-ND licence](https://github.com/Eagle-Studios/CE_Mods/blob/main/LicenseStrict.md) <br>
+The files included here are for reference **ONLY** <br>
+To use these files you MUST use **CE - Terrains Core** as a required addon. <br>
 
 
 ### CE_RoadSurfaces (UK)

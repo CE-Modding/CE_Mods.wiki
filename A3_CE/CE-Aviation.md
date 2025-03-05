@@ -7,9 +7,9 @@ Provides various aviation munitions, that are able to be fitted to most aircraft
 
 #### Assets Provided:
 - (CE) Air-Launched Cruise Missile (ALCM)
-  - Is literally just a Mk.41 VLS Cruise Missile.
-  - Uses the R-77 Model from RHS AFRF to be smaller in size. (Proper model is in the works!)
-  - Has some stats changed to be more suitable as a proper ALCM. 
+  - Has a proper p3d that resembles the [Storm Shadow](https://www.mbda-systems.com/products/deep-strike/storm-shadow-scalp)
+  - Functions as a proper ALCM should. 
+  - Has a display 'vehicle' that includes hidden selections (See [Filepaths](CE-Filepaths) for more info)
 
 - (CE) AGM-114L HARM
   - Is a Radar Guided AGM-114L for use in SEAD operations.
@@ -22,7 +22,7 @@ Provides various aviation munitions, that are able to be fitted to most aircraft
  
 - (CE) Fuel Tank
   - Is just a dummy weapon, made to look cool!
-  - If you do manage to launch it/explode it, it has **5000** hit damage.
+  - If you do manage to launch it/explode it, it has **5000** hit and **1100** explosion damage!
  
 - (CE) 50cal Gunpod
   - Is literally just a .50cal, in a gunpod.
@@ -181,7 +181,7 @@ magazines[]=
 };
 ```
 
-### HangarGates
+### CE_HangarGates
 This is a minor mod that just adds in premade compostions for "SilentFox's ★ Aircraft Shelter Gate" <br>
 
 - It is entirely a softdependency mod, that only functions if you subscribe and load "SilentFox's ★ Aircraft Shelter Gate". <br>
