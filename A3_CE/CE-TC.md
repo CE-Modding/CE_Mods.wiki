@@ -93,11 +93,38 @@ Invidual Terrains may require the use of additional mods, such like:
 Project America (@warbirdguy1) for the Limestone worldData (Lighting, Weather, Clutter etc) <br>
 ![Link](https://i.gyazo.com/355f1ed5e8064c4747c4ee8f5cef7951.png) <br>
 
+### CE_MiddleEastWorld
+
+#### Description: 
+Contains config and source-code for my Middle Eastern terrains
+
+#### Assets Provided:
+- CE_MiddleEastWorld
+ - Base worldName is the parent CfgWorlds class (The following inherit from this)
+
+- CE_Afghan
+  - Afghan themed CfgWorlds type. [Lat/Long Location](https://geohack.toolforge.org/geohack.php?params=34_31_18_N_69_10_50_E)
+
+#### Addons Required:
+```
+"A3_Map_Data",
+"CE_MAIN",
+"CE_GroundSurfaces",
+"CE_RoadSurfaces",
+"CE_Markers",
+"CE_Objects",
+"CE_Structures"
+```
+
+#### Permissions Obtained:
+Anizay (APL-SA) for the Middle Eastern worldData (Lighting, Weather, Clutter etc) <br>
+![Link](https://i.gyazo.com/c0fa8809b98aacd9de18089e2a15253b.png) <br>
+
 ### CE_GroundSurfaces
 
 #### Description: 
 Contains surface texture files, soley to be used in terrains. <br>
-Filepaths for surfaces can be found at [Filepaths](CE-Filepaths) <br>
+Filepaths for surfaces can be found at [Filepaths](CE-FilepathReferences) <br>
 
 #### Addons Required:
 ```
@@ -112,12 +139,13 @@ Surface Textures have come from a variety of sources, the mods below have been s
 - [Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
 - [Libertad](CE-TLAL).
 - [Northern Takistan](https://steamcommunity.com/sharedfiles/filedetails/?id=2829330653).
+- [Anizay](https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181).
 
 ### CE_RoadSurfaces
 
 #### Description: 
 Contains road texture files, soley to be used in terrains. <br>
-Filepaths for roads can be found at [Filepaths](CE-Filepaths) <br>
+Filepaths for roads can be found at [Filepaths](CE-FilepathReferences) <br>
 
 #### Addons Required:
 ```
@@ -130,6 +158,7 @@ Filepaths for roads can be found at [Filepaths](CE-Filepaths) <br>
 #### Permissions Obtained:
 Road Textures have come from a variety of sources, the mods below have been some of the sources:
 - [Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
+- [Anizay](https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181).
 
 ### CE_Markers
 
@@ -191,7 +220,7 @@ Contains textures for Firing Ranges.
 - CE_Objects_XXXm
  - Has 100m/200m/300m/400m/500m/600m/700m/800m/900m boards.
  - Uses the Big Billboard as a base. <br>
-Filepaths for the images can be found at [Filepaths](CE-Filepaths) <br>
+Filepaths for the images can be found at [Filepaths](CE-FilepathReferences) <br>
 ![Link](https://i.gyazo.com/bf2f0cd4b97d182388c91f9f202734f5.jpg) <br>
 
 ### CE_Objects_AirportAssets
