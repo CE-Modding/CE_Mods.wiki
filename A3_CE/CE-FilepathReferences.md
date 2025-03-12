@@ -63,6 +63,114 @@ S2 is a typical road, normally provides both directions of travel with their own
 \CE_RoadSurfaces\Data\Roadtex_UK\ce_uk_singlecarriageway_highway_smdi.paa
 ```
 
+### CE_RoadSurfaces (US)
+#### Paved Dirt Road
+```
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad.rvmat
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_end_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_sm.paa
+```
+#### Paved Dirt Road (Appears Brighter/Newer)
+```
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_bright.rvmat
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_bright_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_bright_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_America\ce_us_paved_dirtroad_bright_sm.paa
+```
+
+### CE_RoadSurfaces (Desert)
+#### Dirt Road
+```
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_road_sm.paa
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_road.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_road_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_road_end_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_road_nohq.paa
+```
+#### Dirt Trail
+```
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_trail_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_trail_sm.paa
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_trail.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_trail_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Desert\ce_desert_dirt_trail_end_ca.paa
+```
+
+### CE_RoadSurfaces (Tropical)
+#### Main Road (Brown)
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_mainroad_main_road_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_mainroad_main_road.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_mainroad_main_road_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_mainroad_main_road_end_ca.paa
+```
+
+#### Main Road
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_main_road_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_main_road.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_main_road_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_main_road_end_ca.paa
+```
+
+#### City Road
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_city_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_city.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_city_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_city_end_ca.paa
+```
+
+#### City Road (With Roadside Parking Space)
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_cityparking_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_cityparking.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_cityparking_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_cityparking_end_ca.paa
+```
+
+#### Harbour 'Road'
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_harbour_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_harbour.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_harbour_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_harbour_end_ca.paa
+```
+
+#### Side Road
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_road_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_road.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_road_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roadtarmac_road_end_ca.paa
+```
+
+#### Surface Mine (With Dumper Tread Marks)
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_mine_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_mine.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_mine_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_mine_end_ca.paa
+```
+
+#### Dirt Path
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_path_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_path.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_path_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_roaddirt_path_end_ca.paa
+```
+
+#### Dirt Trail
+```
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_traildirt_trail_nohq.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_traildirt_trail.rvmat
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_traildirt_trail_ca.paa
+\CE_RoadSurfaces\Data\Roadtex_Tropical\ce_tropical_traildirt_trail_end_ca.paa
+```
+
 ### CE_Objects_FiringRanges
 ```
 \CE_Objects\Data\FiringRanges\100_900\900m.paa
