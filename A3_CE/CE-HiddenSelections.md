@@ -19,8 +19,8 @@ hiddenSelectionsTextures[]=
 };
 ```
 
-### CE_Objects_AirportXXXX_Runway_End_Threshold_Blank
-XXXX being the type of surface, as defined by folder/config, see (Terrains (Core))[CE-TC] for available surface types. <br>
+### CE_Objects_zAirportCustom_Runway_End_Threshold_Blank
+Note that this info is just to show that the Threshold has 2 different selections, the rest of zAirportCustom uses only 1 selection "usertexture" <br>
 ```
 hiddenSelections[]=
 {

@@ -40,6 +40,9 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 [CE - Vurtual M998 Edited](CE-Vurtual-M998-Edit) --- [Mod Download Link]() <br>
 [CE - Zen Markers Remove Editable](CE-Zen-Markers) --- [Mod Download Link]() <br>
 
+[CE - Filepaths](CE-FilepathReferences)
+[CE - HiddenSelections](CE-HiddenSelections)
+
 <br> <br>
 
 [Fallout London (Nexus)](https://next.nexusmods.com/profile/EagleStudios/mods?gameId=6332)
