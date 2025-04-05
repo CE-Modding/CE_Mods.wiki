@@ -69,27 +69,30 @@ Road Textures have come from a variety of sources, the mods below have been some
 #### Description: 
 Contains CfgLocationTypes and texture files, primarily to be used in terrains. 
 
-#### Assets Provided:
-- CEloc_Helipad
- - Is a Helipad / LZ Marker <br>
+#### RscMapControl Assets Provided:
+- CE_Helipad
+ - Is a Helipad / LZ Marker Icon for NamedProperties. <br>
  ![Link](https://i.imgur.com/hhvCLau.png) <br>
- - Appears in BLUFOR Blue.
 
-- CEloc_HeliService
- - Is a Helicopter Servicing Area Marker <br>
+- CE_HeliService
+ - Is a Helicopter Servicing Area Icon for NamedProperties. <br>
  ![Link](https://i.imgur.com/cBDOtas.png) <br>
- - Appears in White (As Shown In Image).
 
-- CEloc_Hospital
- - Is a Hospital marker <br>
- ![Link](https://i.imgur.com/16bKHTA.png) <br>
- - Appears in Back and White (As Shown In Image).
+#### CfgLocationTypes Assets Provided:
 
 - CEloc_MinorLocation
  - Inherits from VegetationFir
   - Does not have a texture/marker. 
   - Copies the style of text & size of text. 
 
+- CEloc_Strategic
+  - Uses Strategic LocationType Config but changes colour to something less useless.
+
+- CEloc_Airport
+  - Uses Airport LocationType Config but changes colour to something less useless.
+
+- CEloc_Industrial
+  - Uses NameLocal LocationType Config but changes colour to a suitable industrial area colour.
 
 #### Addons Required:
 ```
