@@ -31,3 +31,9 @@ Contained Mods (With Permissions)
   - Permission for Assets to be pulled/used for my own terrains given via Discord ![Link](https://i.gyazo.com/8e01650de8aac7268bae37b092761395.png)
   - Includes E76 Roads
 
+- [PLP/Poolpunk ](https://steamcommunity.com/profiles/76561198014008803)
+  - APL ![Link](https://i.gyazo.com/f7880714c11563e7aecf8c740af3f920.png)
+    - [PLP Urban Packs: Barriers and Fences](https://steamcommunity.com/workshop/filedetails/?id=701300272)
+    - [PLP Urban Packs: Private Property](https://steamcommunity.com/sharedfiles/filedetails/?id=2333872618)
+    - [PLP Beach Objects](https://steamcommunity.com/workshop/filedetails/?id=488686521)
+    - [PLP Containers](https://steamcommunity.com/workshop/filedetails/?id=504690333)
