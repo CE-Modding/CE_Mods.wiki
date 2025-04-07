@@ -37,3 +37,8 @@ Contained Mods (With Permissions)
     - [PLP Urban Packs: Private Property](https://steamcommunity.com/sharedfiles/filedetails/?id=2333872618)
     - [PLP Beach Objects](https://steamcommunity.com/workshop/filedetails/?id=488686521)
     - [PLP Containers](https://steamcommunity.com/workshop/filedetails/?id=504690333)
+
+- [Mattaust](https://steamcommunity.com/id/Mattaustr)
+  - CC BY 4.0 ![Link](https://i.gyazo.com/98f3204fa863880074cc4d0fa834564a.png)
+    - MM_Engineering
+    
