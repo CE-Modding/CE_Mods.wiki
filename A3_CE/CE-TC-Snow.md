@@ -1,4 +1,4 @@
-## CE - Terrains (Core-America)
+## CE - Terrains (Core-Winter)
 #### Description: 
 Contains my (base) Winter terrain config <br>
 This mod is published under my [ADPL-SA](https://github.com/Eagle-Studios/CE_Mods/blob/main/License%2BDayz.md) <br>
@@ -12,7 +12,7 @@ Contains base config and source-code for my Winter/Cold Climate based terrains &
 #### Assets Provided:
 - CE_WinterGeneric
  - Base worldName is the parent CfgWorlds class (Other terrains may inherit from this)
-  - Contains 2 special hpps which can be added to terrains to add additional spice
+  - Contains 2 special hpps which can be added to terrains to add additional snowy spice
     - #include "\CE_WinterGeneric\ace-weather.hpp"
       - Adds proper cold ACE weather stats
 		- #include "\CE_WinterGeneric\VTF_Lybor_CfgWorldData.hpp"
