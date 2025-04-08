@@ -10,6 +10,7 @@ For info on my Terrain Configs, you need to view the seperate pages dedicated to
 [American (Tropical) Terrains](CE-TC-USTrop)
 [Middle Eastern Terrains](CE-TC-ME)
 [European Terrains](CE-TC-EU)
+[Winter (Base) Terrains](CE-TC-Snow)
 
 
 ### CE_Objects
@@ -44,6 +45,7 @@ Surface Textures have come from a variety of sources, the mods below have been s
 - [Libertad](CE-TLAL).
 - [Northern Takistan](https://steamcommunity.com/sharedfiles/filedetails/?id=2829330653).
 - [Anizay](https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181).
+- [Lybor](https://steamcommunity.com/sharedfiles/filedetails/?id=3013515917&searchtext=winter)
 
 ### CE_RoadSurfaces
 
@@ -63,6 +65,7 @@ Filepaths for roads can be found at [Filepaths](CE-FilepathReferences) <br>
 Road Textures have come from a variety of sources, the mods below have been some of the sources:
 - [Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
 - [Anizay](https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181).
+- [Lybor](https://steamcommunity.com/sharedfiles/filedetails/?id=3013515917&searchtext=winter)
 
 ### CE_Markers
 
@@ -83,17 +86,30 @@ Contains CfgLocationTypes and texture files, primarily to be used in terrains.
 - CEloc_MinorLocation
  - Inherits from VegetationFir
   - Does not have a texture/marker. 
-  - Copies the style of text & size of text. 
+  - Copies the style of text & size of text.
+  ![Link](https://i.imgur.com/ZSarvOG.jpeg)
+
+- CEloc_ImportantLocation
+  - Inherits from CEloc_MinorLocation
+  - Instead uses Black text colour.
+  ![Link](https://i.imgur.com/4QWiGOw.jpeg)
+
+- CEloc_MinorWaterway
+  - Inherits from NameMarine
+  - Used for smaller waterways/bayous/streams, and as such has less importance over other markers.
+  ![Link](https://i.imgur.com/2zPjouV.jpeg)
 
 - CEloc_Strategic
-  - Uses Strategic LocationType Config but changes colour to something less useless.
+  - Uses Strategic LocationType Config but changes text colour to be Purple-Greyish.
+  ![Link](https://i.imgur.com/p74NoLq.jpeg)
 
 - CEloc_Airport
-  - Uses Airport LocationType Config but changes colour to something less useless.
+  - Uses Airport LocationType Config but changes text colour to be Dark-Purple.
+  ![Link](https://i.imgur.com/8BgpSIB.jpeg)
 
 - CEloc_Industrial
-  - Uses NameLocal LocationType Config but changes colour to a suitable industrial area colour.
-
+  - Uses NameLocal LocationType Config but changes text colour to be Grey-ish.
+  ![Link](https://i.imgur.com/QvEFpUF.jpeg)
 #### Addons Required:
 ```
 "CE_MAIN",
