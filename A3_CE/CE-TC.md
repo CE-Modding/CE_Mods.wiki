@@ -5,12 +5,13 @@ This mod is published under my [APL-ND licence](https://github.com/Eagle-Studios
 
 ### Terrain Configs
 For info on my Terrain Configs, you need to view the seperate pages dedicated to them:
-[UK Terrains](CE-TC-UK)
-[American Terrains](CE-TC-US)
-[American (Tropical) Terrains](CE-TC-USTrop)
-[Middle Eastern Terrains](CE-TC-ME)
-[European Terrains](CE-TC-EU)
-[Winter (Base) Terrains](CE-TC-Snow)
+- [UK Terrains](CE-TC-UK)
+- [American Terrains](CE-TC-US)
+- [American (Tropical) Terrains](CE-TC-USTrop)
+- [Middle Eastern Terrains](CE-TC-ME)
+- [European Terrains](CE-TC-EU)
+- [Winter (Base) Terrains](CE-TC-Snow)
+- [African Terrains](CE-TC-Africa)
 
 
 ### CE_Objects
@@ -45,7 +46,7 @@ Surface Textures have come from a variety of sources, the mods below have been s
 - [Libertad](CE-TLAL).
 - [Northern Takistan](https://steamcommunity.com/sharedfiles/filedetails/?id=2829330653).
 - [Anizay](https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181).
-- [Lybor](https://steamcommunity.com/sharedfiles/filedetails/?id=3013515917&searchtext=winter)
+- [Lybor](https://steamcommunity.com/sharedfiles/filedetails/?id=3013515917).
 
 ### CE_RoadSurfaces
 
@@ -65,7 +66,7 @@ Filepaths for roads can be found at [Filepaths](CE-FilepathReferences) <br>
 Road Textures have come from a variety of sources, the mods below have been some of the sources:
 - [Scottish Highlands](https://steamcommunity.com/workshop/filedetails/?id=2214384530).
 - [Anizay](https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181).
-- [Lybor](https://steamcommunity.com/sharedfiles/filedetails/?id=3013515917&searchtext=winter)
+- [Lybor](https://steamcommunity.com/sharedfiles/filedetails/?id=3013515917).
 
 ### CE_Markers
 
