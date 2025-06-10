@@ -40,8 +40,8 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 [CE - Vurtual M998 Edited](CE-Vurtual-M998-Edit) --- [Mod Download Link]() <br>
 [CE - Zen Markers Remove Editable](CE-Zen-Markers) --- [Mod Download Link]() <br>
 
-[CE - Filepaths](CE-FilepathReferences)
-[CE - HiddenSelections](CE-HiddenSelections)
+[CE - Filepaths](CE-FilepathReferences) <br>
+[CE - HiddenSelections](CE-HiddenSelections) <br>
 
 <br> <br>
 
