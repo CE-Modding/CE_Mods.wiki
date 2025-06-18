@@ -2,12 +2,6 @@
 ## System Requirements (Version 2.20)
 ![System Requirements](https://i.gyazo.com/a72c16e753342fa1abc17a736236d050.png)
 
-## Video Settings
-### Auto-Detect
-- Always, Always, Always Use Auto-Detect BEFORE Setting / Editing Your Video Settings.
-- 
-
-
 # Arma 3 Sync Settings
 
 ## Launcher Options
@@ -89,3 +83,38 @@ Result: This Result Is For a PC with 12GB VRAM.
     - It has restricted the usage of newer C++ language features, certain optimizations, etc. 
     - Deprecating support will save our very small remaining Live Ops team valuable time, and it will unlock some more optimization opportunities. 
     - In a similar vein, we will also drop support for Windows 7 and 8, just like Steam has already done for its client.
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Video Settings
+### Auto-Detect
+- Always, Always, Always Use Auto-Detect BEFORE Setting / Editing Your Video Settings.
+- 
