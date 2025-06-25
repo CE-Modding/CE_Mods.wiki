@@ -33,8 +33,8 @@
 - The -enableHT parameter has no effect if -cpuCount is set, so setting both is wrong. 
     - Bohemia's tests have shown that -enableHT performs worse, but it may depend on your hardware.
 
-### Huge Pages: https://en.wikipedia.org/wiki/Page_(computer_memory)#Huge_pages
-- Allows Malloc to use HUGE Virtual Memory Page Files
+### Huge Pages: https://wiki.debian.org/Hugepages
+- Allows Malloc to use Huge Virtual Memory Page Files, Highly Recommended"
 
 ### No Splash Screen: Tells The Engine To Bypass The Splash Screens
 - Skips The Logos When Launching The Game.
