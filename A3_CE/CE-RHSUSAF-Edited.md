@@ -91,7 +91,7 @@ class CE_CAS_HEI // CE_MELB_AH6M_CAS_HEI
 
 ### Description: 
 Adds non-existent ammo box types. <br>
-Adds UI for quickly seeing what ammo is which in inventory.  <br>
+Adds UI for quickly seeing what ammo is which in inventory. <br>
 Adds ACE specific ammo to ammo boxes.
 
 ### Ammo Provided:
@@ -178,12 +178,12 @@ picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_AP.paa";
 
 #### Template (Without Ammo Type UI)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\Zmagazine_Template.paa";
-- [Download Here](https://drive.google.com/file/d/1Bwrg2zBd4fce8uJwWleIlmHqVYH_dLkU/view?usp=sharing)  <br>
+- [Download Here](https://drive.google.com/file/d/1Bwrg2zBd4fce8uJwWleIlmHqVYH_dLkU/view?usp=sharing) <br>
 ![Template Magazine UI Picture (Without Ammo Type UI)](https://i.gyazo.com/87cb37003d08225567dc0cbd8d892a52.png)
 
 #### Template (With Ammo Type UI)
 - picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine.paa";
-- [Download Here](https://drive.google.com/file/d/1BmybmhwpsNwYL7QSV8t5zpWSEZVp0gX9/view?usp=sharing)  <br>
+- [Download Here](https://drive.google.com/file/d/1BmybmhwpsNwYL7QSV8t5zpWSEZVp0gX9/view?usp=sharing) <br>
 ![Template Magazine UI Picture (With Ammo Type UI)](https://i.gyazo.com/f8ccb6db93764941b184df2386926ff6.png)
 
 #### ARMOUR PIERCING (AP)
@@ -217,11 +217,11 @@ picture="\CE_RHSUSAF_MagsAmmo_Data\ui\magazine_AP.paa";
 ### RHICC_RHS
 
 #### Description: 
-Adds a bridge between RHSUSAF and [RHICC](https://steamcommunity.com/sharedfiles/filedetails/?id=2942075551)  <br>
+Adds a bridge between RHSUSAF and [RHICC](https://steamcommunity.com/sharedfiles/filedetails/?id=2942075551) <br>
 
-- RHICC mod is setup as softdependency, it only functions if you subscribe and load "RHICC (Rigid Hull Inflatable Commando Craft)"  <br>
+- RHICC mod is setup as softdependency, it only functions if you subscribe and load "RHICC (Rigid Hull Inflatable Commando Craft)" <br>
 
-- This mod DOES NOT override the standard RHICC. This means the default RHICC assets WILL NOT have/use this config.  <br>
+- This mod DOES NOT override the standard RHICC. This means the default RHICC assets WILL NOT have/use this config. <br>
 
 #### Assets Provided:
 - RHS_RHICC_MAIN
@@ -248,43 +248,54 @@ Adds a bridge between RHSUSAF and [RHICC](https://steamcommunity.com/sharedfiles
 "RHICC"
 ```
 
-### TFV_opscore
+### CE_RHSUSAF_Equipment_Data
 
 #### Description: 
-Re-textures the RHS op-cores Covers and adds some common camouflage patterns  <br>
-Is just a recomplied (and non-edited) version of https://steamcommunity.com/sharedfiles/filedetails/?id=2845206786 
+Provides textures for CE_RHSUSAF_Equipment (See Below) <br>
 
-- The ACE compat that the original mod comes with, is now setup as softdependency, it only functions if you subscribe and load "ACE" <br>
+### CE_RHSUSAF_Equipment
+
+#### Description: 
+Provides config for Equipment re-texturing. <br>
 
 #### Assets Provided:
-*Please see the original mods' steam page for images of the following* <br>
-- TFV_headgear_opscore_cover_mc
-  - Multicam Cover
-    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+- ACH Headgear (With ESS & Headset & Norotos/NVG-Mount Variants)
+  - Camos Available: UN, Multicam, Tan, M81, White
 
-- TFV_headgear_opscore_cover_mcA
-  - Multicam Arid Cover
-    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
-
-- TFV_headgear_opscore_cover_mcB
-  - Multicam Black Cover
-    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
-
-- TFV_headgear_opscore_cover_mcT
-  - Multicam Tropic Cover
-    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
-
-- TFV_headgear_opscore_cover_rgr
-  - Tan Cover
-    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
-
-- TFV_headgear_opscore_cover_blk
-  - Black Cover
-    - Variants: Plain, Peltors, Peltors+NSW, Peltors+Camera
+- Opscore FAST-MT (With Cover & Headset & NSW & Camera Variants)
+  - Camos Available: Multicam (Standard/Arid/Tropical/Black), Ranger Green, AOR1, AOR2, Black
 
 #### Required Addons:
 ```
-"rhsusf_infantry",
-"rhsusf_infantry2"
+"rhsusf_main",
+"CE_RHSUSAF_Equipment_Data",
+"CE_MAIN"
 ```
 
+### CE_RHSUSAF_VehicleTextures_Data
+
+#### Description: 
+Provides textures for CE_RHSUSAF_VehicleTextures (See Below) <br>
+
+#### Permissions Obtained:
+- UH-1H (Nemo) ![Link](https://i.gyazo.com/d3a65ccee5fa5d016353af3422859e14.png) <br>
+
+### Bro_MELB_Skins
+
+#### Description: 
+Provides MELB textures for CE_RHSUSAF_VehicleTextures (See Below) <br>
+
+#### Permissions Obtained:
+- MELB (Bromine) ![Link](https://i.gyazo.com/c33240301703bb22bec5a02f7ad6840f.png) <br>
+
+### CE_RHSUSAF_VehicleTextures
+
+#### Description: 
+Provides config for Vehicle re-texturing. <br>
+
+#### Assets Provided:
+- MELB
+  - Camos Available: UN, Multicam, Tan, M81, White
+
+- UH-1H
+  - 
