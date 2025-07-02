@@ -67,10 +67,11 @@ Result: This Result Is For a PC with 12GB VRAM.
 ## Arma 3 Executable Location
 ALWAYS ENSURE YOU ARE USING a x64.exe!
 - Arma3_x64.exe
-- DO NOT USE Arma3profiling_x64.exe
+
 - It Is Highly Suggested to use the Profiling build 
     - From 3CB's LifeTap, Here Is A Full Explanation:
         ![PerformanceProfilingExplanation](https://i.gyazo.com/55a84b05b1645748314eb90dcbeff439.png)
+    - DO NOT USE Arma3profiling_x64.exe
 
 - Why not 32 bit? Bohemia's 2.20 OPREP explains:
     - Update 2.20 will be the last version of Arma 3 supporting its 32-bit application to a reasonable degree. 
