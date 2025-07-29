@@ -253,6 +253,10 @@ Adds a bridge between RHSUSAF and [RHICC](https://steamcommunity.com/sharedfiles
 #### Description: 
 Provides textures for CE_RHSUSAF_Equipment (See Below) <br>
 
+#### Permissions Obtained:
+- Simpel (Helmets, Smocks, Gorkas) <br>
+![Simpel's Permission](https://i.gyazo.com/875bc98c526b2af7f9fbe3bf022961f8.png)  <br>
+
 ### CE_RHSUSAF_Equipment
 
 #### Description: 
@@ -278,7 +282,8 @@ Provides config for Equipment re-texturing. <br>
 Provides textures for CE_RHSUSAF_VehicleTextures (See Below) <br>
 
 #### Permissions Obtained:
-- UH-1H (Nemo) ![Link](https://i.gyazo.com/d3a65ccee5fa5d016353af3422859e14.png) <br>
+- UH-1H (Nemo) <br>
+![Nemo's Permission](https://i.gyazo.com/d3a65ccee5fa5d016353af3422859e14.png) <br>
 
 ### Bro_MELB_Skins
 
@@ -286,7 +291,8 @@ Provides textures for CE_RHSUSAF_VehicleTextures (See Below) <br>
 Provides MELB textures for CE_RHSUSAF_VehicleTextures (See Below) <br>
 
 #### Permissions Obtained:
-- MELB (Bromine) ![Link](https://i.gyazo.com/c33240301703bb22bec5a02f7ad6840f.png) <br>
+- MELB (Bromine) <br>
+![Bromine's Permission](https://i.gyazo.com/c33240301703bb22bec5a02f7ad6840f.png) <br>
 
 ### CE_RHSUSAF_VehicleTextures
 
