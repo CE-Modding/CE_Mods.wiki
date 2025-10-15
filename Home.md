@@ -35,7 +35,6 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 [CE - RHSUSAF Edited](CE-RHSUSAF-Edited) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3256573336) <br>
 [CE - RHSAFRF Edited](CE-RHSAFRF-Edited) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3508738513) <br>
 [CE - Royal Australian Navy](CE-RAN) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3386071901) <br>
-[CE - Silo](CE-SILO) --- [Mod Download Link]() <br>
 [CE - SKYSHIELD](CE-SKYSHIELD) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2951358233) <br>
 [CE - STANTA](CE-STANTA) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3285804212) <br>
 [CE - Vurtual M998 Edited](CE-Vurtual-M998-Edit) --- [Mod Download Link]() <br>
@@ -59,3 +58,4 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 
 ### General Files (Help Files, References etc)
 [Arma 3 Video Settings & Arma 3 Sync Settings](A3-Settings) <br>
+[Arma 3 Recommended Client-Side Mods](Clientside-Mods) <br>
