@@ -179,8 +179,111 @@ Contains Airport Helipad assets.
 I have added a simple naming convention "[Helipad Type (I.e Military, Civilian, Rescue)] Colour of Helipad" ex: [Rescue] White with Red H 
 
 #### Assets Provided:
-  - CE_Airport_Helipads_CC
-    - Helipad styled to look like the ones found in Command & Conquer Generals
+
+  - CE_Airport_Helipads_A3_Square
+    - A3 Square Helipad w/ Marking
     ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
-    
-    - I have also added all the Vanilla helipads into this section.
+  
+  - CE_Airport_Helipads_A3_Square_Outline
+    - A3 Square Helipad w/o Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_A3_Square_OutlineMid
+    - A3 Square Helipad w/o Marking (Mid Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_A3_Square_OutlineEnd
+    - A3 Square Helipad w/o Marking (End Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_A3_SquareRescue
+    - A3 Square Rescue Helipad w/ Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_A3_SquareRescue_Outline
+    - A3 Square Rescue Helipad w/o Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_A3_SquareRescue_OutlineMid
+    - A3 Square Rescue Helipad w/o Marking (Mid Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_A3_SquareRescue_OutlineEnd
+    - A3 Square Rescue Helipad w/o Marking (End Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_CE_SquareCC
+    - C&C Generals Helipad w/ Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_CE_SquareCC_Outline
+    - C&C Generals Helipad w/o Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_CE_SquareCC_OutlineMid
+    - C&C Generals Helipad w/o Marking (Mid Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_CE_SquareCC_OutlineEnd
+    - C&C Generals Helipad w/o Marking (End Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  <br>
+
+  - CE_Airport_Helipads_A3_Circle
+    - A3 Circle Helipad w/ Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_A3_Circle_Outline
+    - A3 Circle Helipad w/o Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_A3_CircleJumpTarget
+    - A3 Circle Jump Target w/ Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_A3_CircleCiv
+    - A3 Circle Civilian Helipad w/ Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_A3_CircleCiv_Outline
+    - A3 Circle Civilian Helipad w/o Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+   <br>
+
+  - CE_Airport_Helipads_CE_Hex
+    - CE Hexagon Helipad w/ Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_CE_Hex_Outline
+    - CE Hexagon Helipad w/o Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_CE_Hex_OutlineMid
+    - CE Hexagon Helipad w/o Marking (Mid Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_CE_Hex_OutlineEnd
+    - CE Hexagon Helipad w/o Marking (End Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_CE_HexRescue
+    - CE Hexagon Rescue Helipad w/ Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_CE_Hex_W_Outline
+    - CE Hexagon Helipad w/o Marking
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+  - CE_Airport_Helipads_CE_Hex_W_OutlineMid
+    - CE Hexagon Helipad w/o Marking (Mid Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+
+  - CE_Airport_Helipads_CE_Hex_W_OutlineEnd
+    - CE Hexagon Helipad w/o Marking (End Piece)
+    ![Link](https://i.gyazo.com/6785dfef8cc0d4567152d6c23f9bcf7c.png) <br>
+  
+
+  
+
