@@ -14,6 +14,23 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 
 [Arma 3 (Steam)](https://steamcommunity.com/id/CEagle/myworkshopfiles/?appid=107410&sort=score&browsefilter=myfiles&view=imagewall)
 ======
+[CE - MAIN](CE-MAIN) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3369381641)<br>
+[CE - RHS Edits & Additions](CE-RHS-EA-HOME) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3256573336)<br>
+[CE - Aviation Munitions](CE-AvMunitions-HOME) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3255957527)<br>
+[CE - RHS 2365](CE-RHS-2635-HOME) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3770218068)<br>
+[CE - RHS Cold War](CE-RHS-CW-HOME) --- [Mod Download Link]()<br>
+[CE - Modular Crye AVS](CE-AVS) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3778375210)<br>
+[CE - RHS Armoured Recovery Vehicles (Standalone)](CE-ARV) --- [Mod Download Link]()<br>
+[CE - RHS Naval Assets (Standalone)](CE-Naval) --- [Mod Download Link]()<br>
+[CE - Press Assets (Standalone)](CE-Press) --- [Mod Download Link]()<br>
+[CE - RHS Aggressor Squadrons (Standalone)](CE-Agg) --- [Mod Download Link]()<br>
+[CE - RHS United Nations (Standalone)](CE-Agg) --- [Mod Download Link]()<br>
+
+
+
+
+
+======
 [Blastcore Murr Edited](Blastcore-Murr-Edited) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2904288133)<br>
 [Ballistic Missiles V2](Ballistic-Missiles-V2) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2850556094)<br>
 [CE - 3CB BAF ACE Arsenal Extended](CE-BAF-ACEX) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3263613442)<br>
@@ -31,9 +48,6 @@ Clicking the mod name will take you to the respective readme page *EX: Clicking 
 [CE - Updated Compats for Kimi HMDS](CE-HMDs) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3264532349) <br>
 [CE - KAT Chemical Extended](CE-KAT-ChemicalExtended) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2942916901) <br>
 [CE - MAIN](CE-MAIN) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3369381641) <br>
-[CE - Naval](CE-Naval) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3382844451) <br>
-[CE - RHSUSAF Edited](CE-RHSUSAF-Edited) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3256573336) <br>
-[CE - RHSAFRF Edited](CE-RHSAFRF-Edited) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3508738513) <br>
 [CE - Royal Australian Navy](CE-RAN) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3386071901) <br>
 [CE - SKYSHIELD](CE-SKYSHIELD) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=2951358233) <br>
 [CE - STANTA](CE-STANTA) --- [Mod Download Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3285804212) <br>
